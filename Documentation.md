@@ -1,5 +1,3 @@
-# Documentation
-
 [[FAQ]]
 * Frequently asked questions
 
