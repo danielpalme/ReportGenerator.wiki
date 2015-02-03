@@ -1,4 +1,3 @@
-# FAQ
 ### Can you add feature XYZ to the report?
 Just [ask](https://github.com/danielpalme/ReportGenerator/issues) or learn how to create [[Custom reports]].
 
