@@ -83,7 +83,7 @@ public class CsvSummaryReportBuilder : IReportBuilder
 * Compile
 * Drop the DLL in the installation directory of ReportGenerator.
 
-**Download**: [Sample project|CustomReportTypes.zip]
+**Download**: [Sample project](http://danielpalme.github.io/ReportGenerator/resources/CustomReportTypes.zip)
 
 ## Advanced
 * The class `Palmmedia.ReportGenerator.Properties.ReportResources` already defines some resource strings. You may want to reuse them in your reports.
