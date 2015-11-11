@@ -17,4 +17,6 @@ This page explains how ReportGenerator calculates its metrics.
 **Line coverage**: _Covered lines_ devided by _Coverable lines_. Only available if _Coverable lines_ is greater than 0.
 
 **Branch coverage**: _Covered branches_ devided by _Total branches_. Only available if _Total branches_ is greater than 0.  
-_Covered branches_ is the number of executed branches. _Total branches_ is the total number of branches.
+_Covered branches_ is the number of executed branches. _Total branches_ is the total number of branches.  
+Only "real" branches (```<BranchPoint>``` in _OpenCover _XML)  are taken into account.  
+_OpenCover_ counts differently here, it counts one extra branch per method.
