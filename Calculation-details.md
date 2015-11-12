@@ -6,7 +6,7 @@ This page explains how ReportGenerator calculates its metrics.
 
 **Files**: The number of distinct files containing classes.
 
-**Covered lines**: The number of lines that got executed at least once. Most coverage tools don't track by line, but by [sequence point](https://en.wikipedia.org/wiki/Sequence_point). One sequence point can span several lines of code.
+**Covered lines**: The number of lines that got executed at least once. Most coverage tools don't track by line, but by [sequence point](https://en.wikipedia.org/wiki/Sequence_point). One sequence point can span several lines of code. Sequence points are mapped to the corresponding lines of code.
 
 **Uncovered lines**: The number of lines that never got executed.
 
