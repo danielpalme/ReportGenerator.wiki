@@ -10,8 +10,15 @@ Here you find some samples:
 * https://reportgenerator.codeplex.com/discussions/574768
 * [https://reportgenerator.codeplex.com/discussions/549821](https://reportgenerator.codeplex.com/discussions/549821#post1260590)
 
-### The HTML summary report contains a column for *Branch Coverage* but no results. How can I get results?
-This feature is currently only supported by [OpenCover](https://github.com/OpenCover/opencover) (version 4.5.3207 and above).
+### Which coverage tool supports which features in the HTML report?
+|             |**Line coverage**|**Branch coverage**|**Coverage by test method**|**# Method metrics**|
+|:------------|:---------------:|:-----------------:|:-------------------------:|-------------------:|
+|**OpenCover**|x|x|x|5|
+|**PartCover**|x|||0|
+|**dotCover**|x|||0|
+|**Visual Studio**|x|||2|
+|**NCover**|x|||0|
+|**Cobertura**|x|x||3|
 
 ### I get a *FileLoadException* when executing ReportGenerator. How can I fix this?
 If you use the [Nuget package](http://www.nuget.org/packages/ReportGenerator) you won't have any problems. It only happens when you use the ZIP download.
