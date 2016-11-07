@@ -3,7 +3,7 @@ Navigate  to *General Settings* of your *Build Configuration Settings* and add t
 
 ``` TARGETDIRECTORY_OF_REPORTGENERATOR/*.* => Coverage.zip ```
 
-Now you download the full report as a ZIP archive and also browse the report in TeamCity.
+Now you can download the full report as a ZIP archive and also browse the report in TeamCity.
 
 # Jenkins
 Navigate  to the *Configure* page of your project and add the following artifact path:
