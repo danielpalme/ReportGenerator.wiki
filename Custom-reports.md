@@ -1,4 +1,4 @@
-ReportGenerator supports several output formats out of the box. Starting with version **2.0** you are able to add custom output formats without modifing the source code of ReportGenerator.  
+ReportGenerator supports several output formats out of the box. Starting with version **2.0** you are able to add custom output formats without modifying the source code of ReportGenerator.  
 Additional formats can be supplied as MEF plugins
 
 ## Basics
@@ -7,7 +7,7 @@ To create a custom report format you have to place a DLL, which contains one or 
 The interface has the following properties and methods:
 * `string ReportType { get; }`  
 The name of the report format. Use this name to create a report in the corresponding format by passing -reporttypes:_MyFormat_ as a commandline argument.  
-If you use the same name as one of the formats that come with ReportGenerator, then your implemention replaces the default one.
+If you use the same name as one of the formats that come with ReportGenerator, then your implementation replaces the default one.
 
 * `string TargetDirectory { get; set; }`  
 The directory where the report file(s) should be saved
