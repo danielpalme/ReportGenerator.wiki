@@ -5,7 +5,7 @@
 * Learn how to create custom reports
 
 [[Custom history storage]]
-* Learn how to store historic files at a custom provider
+* Learn how to store historic files with a custom storage
 
 [[Integration]]
 * Learn how to integrate the HTML report into your build server
