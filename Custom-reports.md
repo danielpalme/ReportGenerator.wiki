@@ -1,4 +1,4 @@
-ReportGenerator supports several output formats out of the box. Starting with version **2.0** you are able to add custom output formats without modifying the source code of ReportGenerator.  
+ReportGenerator supports several [output formats](https://github.com/danielpalme/ReportGenerator/wiki/Output-formats) out of the box. Starting with version **2.0** you are able to add custom output formats without modifying the source code of ReportGenerator.  
 Additional formats can be supplied as MEF plugins
 
 ## Basics
