@@ -1,6 +1,6 @@
 ### What's the difference between _Html_ and _HtmlSummary_ report?
-_HtmlSummary_ creates a single HTML file summary.htm (without links).  
-_Html_ creates the summary as index.htm (with links) and detailed reports for each class.
+**HtmlSummary** creates a single HTML file summary.htm (without links).  
+**Html** creates the summary as index.htm (with links) and detailed reports for each class.
 
 Learn more about [[Output formats]].
 
