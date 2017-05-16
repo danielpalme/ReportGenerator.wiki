@@ -1,6 +1,9 @@
 [[FAQ]]
 * Frequently asked questions
 
+[[Output formats]]
+* Learn which output formats are provided
+
 [[Custom reports]]
 * Learn how to create custom reports
 
