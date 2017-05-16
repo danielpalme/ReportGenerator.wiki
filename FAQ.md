@@ -2,6 +2,8 @@
 _HtmlSummary_ creates a single HTML file summary.htm (without links).  
 _Html_ creates the summary as index.htm (with links) and detailed reports for each class.
 
+Learn more about [[Output formats]].
+
 ### Can you add feature XYZ to the report?
 Just [ask](https://github.com/danielpalme/ReportGenerator/issues) or learn how to create [[Custom reports]].
 
