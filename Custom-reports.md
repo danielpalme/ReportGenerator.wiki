@@ -9,8 +9,8 @@ The interface has the following properties and methods:
 The name of the report format. Use this name to create a report in the corresponding format by passing -reporttypes:_MyFormat_ as a commandline argument.  
 If you use the same name as one of the formats that come with ReportGenerator, then your implementation replaces the default one.
 
-* `string TargetDirectory { get; set; }`  
-The directory where the report file(s) should be saved
+* `IReportConfiguration ReportConfiguration { get; set; }`  
+Contains information about the report configuration. E.g. the directory where the report file(s) should be saved.
 
 * `void CreateClassReport(Class @class, IEnumerable<FileAnalysis> fileAnalyses)`  
 This method is called for every covered class in the coverage report(s). The classes are sorted by assembly then by their name.
