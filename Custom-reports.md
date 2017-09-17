@@ -2,7 +2,7 @@ ReportGenerator supports several [[Output formats]] out of the box. Starting wit
 Additional formats can be supplied as MEF plugins
 
 ## Basics
-To create a custom report format you have to place a DLL, which contains one or multiple implementations of the [IReportBuilder](https://github.com/danielpalme/ReportGenerator/tree/master/ReportGenerator/Reporting/IReportBuilder.cs) interface, in the installation directory of ReportGenerator.
+To create a custom report format you have to place a DLL, which contains one or multiple implementations of the [IReportBuilder](https://github.com/danielpalme/ReportGenerator/blob/master/src/ReportGenerator.Console/Reporting/IReportBuilder.cs) interface, in the installation directory of ReportGenerator.
 
 The interface has the following properties and methods:
 * `string ReportType { get; }`  
@@ -23,7 +23,7 @@ This method is called at the end and the summarized results are supplied.
 In this step-by-step sample the report is generated in CSV format.
 * Create a new *Class Library* project in Visual Studio
 * Add a reference to *ReportGenerator.exe* and to *System.ComponentModel.Composition*
-* Create a new class that implements the [IReportBuilder](https://github.com/danielpalme/ReportGenerator/tree/master/ReportGenerator/Reporting/IReportBuilder.cs) interface.
+* Create a new class that implements the [IReportBuilder](https://github.com/danielpalme/ReportGenerator/blob/master/src/ReportGenerator.Console/Reporting/IReportBuilder.cs) interface.
 * Add the following implementation (or change it as you like):
 ```c#
 using System.Collections.Generic;
@@ -42,7 +42,7 @@ public class CsvSummaryReportBuilder : IReportBuilder
         get { return "CsvSummary"; }
     }
 
-    public string TargetDirectory { get; set; }
+    public IReportConfiguration ReportConfiguration { get; set; }
 
     public void CreateClassReport(Class @class, IEnumerable<FileAnalysis> fileAnalyses)
     {
@@ -50,7 +50,7 @@ public class CsvSummaryReportBuilder : IReportBuilder
 
     public void CreateSummaryReport(SummaryResult summaryResult)
     {
-        string targetPath = Path.Combine(this.TargetDirectory, "Summary.csv");
+        string targetPath = Path.Combine(this.ReportConfiguration.TargetDirectory, "Summary.csv");
 
         using (var reportTextWriter = new StreamWriter(new FileStream(targetPath, FileMode.Create), Encoding.UTF8))
         {
@@ -87,8 +87,8 @@ public class CsvSummaryReportBuilder : IReportBuilder
 
 ## Advanced
 * The class `Palmmedia.ReportGenerator.Properties.ReportResources` already defines some resource strings. You may want to reuse them in your reports.
-* The sample above example is relatively simple. You may also have a look the default [IReportBuilders](https://github.com/danielpalme/ReportGenerator/tree/master/ReportGenerator/Reporting) implementations.  
-Most of them are based on [ReportBuilderBase](https://github.com/danielpalme/ReportGenerator/tree/master/ReportGenerator.Reporting/ReportBuilderBase.cs), which uses an [IReportRenderer](https://github.com/danielpalme/ReportGenerator/tree/master/ReportGenerator.Reporting/Rendering/IReportRenderer.cs) implementation.
+* The sample above example is relatively simple. You may also have a look the default [IReportBuilders](https://github.com/danielpalme/ReportGenerator/blob/master/src/ReportGenerator.Reporting) implementations.  
+Most of them are based on [ReportBuilderBase](https://github.com/danielpalme/ReportGenerator/blob/master/src/ReportGenerator.Reporting/ReportBuilderBase.cs), which uses an [IReportRenderer](https://github.com/danielpalme/ReportGenerator/tree/master/src/ReportGenerator.Reporting/Rendering/IReportRenderer.cs) implementation.
 
-**Attention**: The report builders in [IReportGenerator.Reporting](https://github.com/danielpalme/ReportGenerator/tree/master/ReportGenerator/Reporting) may change in a future release, this may break your code (if you derive from those classes).  
-The interface [IReportBuilder](https://github.com/danielpalme/ReportGenerator/tree/master/ReportGenerator/Reporting/IReportBuilder.cs) will (most likely) not change.
+**Attention**: The report builders in [IReportGenerator.Reporting](https://github.com/danielpalme/ReportGenerator/blob/master/src/ReportGenerator.Reporting/) may change in a future release, this may break your code (if you derive from those classes).  
+The interface [IReportBuilder](https://github.com/danielpalme/ReportGenerator/blob/master/src/ReportGenerator.Console/Reporting/IReportBuilder.cs) will (most likely) not change.
