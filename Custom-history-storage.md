@@ -4,7 +4,7 @@ If you want to store these files in a custom storage (e.g. Amazon S3 or Azure Bl
 This may be helpful, when you use services like [Bamboo](https://www.atlassian.com/software/bamboo).
 
 ## Implementation
-To create a custom history storage you have to place a DLL, which contains one implementation of the [IHistoryStorage](https://github.com/danielpalme/ReportGenerator/tree/master/ReportGenerator/Reporting/History/IHistoryStorage.cs) interface, in the installation directory of ReportGenerator.
+To create a custom history storage you have to place a DLL, which contains one implementation of the [IHistoryStorage](https://github.com/danielpalme/ReportGenerator/blob/master/src/ReportGenerator.Console/Reporting/History/IHistoryStorage.cs) interface, in the installation directory of ReportGenerator.
 
 The interface has the following methods:
 * `IEnumerable<string> GetHistoryFilePaths();`  
@@ -24,7 +24,7 @@ In this example the historic files are retrieved and stored in an Amazon S3 Buck
 * Add the NuGet package [AWSSDK.S3](https://www.nuget.org/packages/AWSSDK.S3) to your project
 
 
-* Create a new class that implements the [IHistoryStorage](https://github.com/danielpalme/ReportGenerator/tree/master/ReportGenerator/Reporting/History/IHistoryStorage.cs) interface.
+* Create a new class that implements the [IHistoryStorage](https://github.com/danielpalme/ReportGenerator/blob/master/src/ReportGenerator.Console/Reporting/History/IHistoryStorage.cs) interface.
 * Add the following implementation (or change it as you like):
 
 ```c#
