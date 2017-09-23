@@ -12,10 +12,28 @@ This page explains how ReportGenerator calculates its metrics.
 
 **Coverable lines**: The number of lines that can be executed. Lines containing comments or method signatures can not be executed.
 
-**Total lines**: The total number of lines. The number of lines of all files are summed up. You have files containing several classes then the result in the summary table and the sum of all classes may differ.  
+**Total lines**: The total number of lines. The number of lines of all files are summed up. If you have files containing several classes then the result in the summary table and the sum of all classes may differ.  
 Reason: The summary table counts every file only once, in the detailed list files are counted several times. E.g.:
 
 ![Total lines](https://cloud.githubusercontent.com/assets/859606/26761496/d5659b9e-4930-11e7-9841-c9b0b7c7e178.png)
+
+Example:  
+Let's assume the code in structured in the following files:
+
+|**File**|**#Lines**|**Classes**|
+|:-------|---------:|----------:|
+|File 1|30|Class 1<br />Class 2|
+|File 2|10|Class 3|
+
+The summary table would show **Total lines** of 40, since every file is counted only once.  
+The detailed list will show a sum of 70 lines, since _File 1_ is counted twice
+
+|**Class1**|**#Lines**|
+|:---------|---------:|
+|Class 1|30|
+|Class 2|30|
+|Class 3|10|
+|**Sum**|**70**|
 
 **Line coverage**: _Covered lines_ devided by _Coverable lines_. Only available if _Coverable lines_ is greater than 0.
 
