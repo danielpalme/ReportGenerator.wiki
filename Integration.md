@@ -1,3 +1,27 @@
+# VSTS
+
+1. Setup a VSTS build agent which runs on your machine: https://YOURACCOUNT.visualstudio.com/CoverageTest/_admin/_AgentQueue
+2. Commit/Push your project to VSTS.  
+I created this sample project: [VSTS_CoverageSample.zip](http://danielpalme.github.io/ReportGenerator/resources/VSTS/VSTS_CoverageSample.zip)  
+It contains a .NET class library and a test project based on xUnit. It also contains two _bat_ files which:
+
+    - Execute the tests with [OpenCover](https://github.com/OpenCover/opencover)
+    - Generate a Cobertura file using [OpenCoverToCoberturaConverter](https://github.com/danielpalme/OpenCoverToCoberturaConverter)
+    - Generate HTML report using [ReportGenerator](https://github.com/danielpalme/ReportGenerator)
+
+3. Setup of build definition in VSTS. In this case I used the ".NET Desktop" template and made some modifications:
+    - Removed the **VsTest** step
+    - Added a **Batch Script** step after **Build solution** which executes the bat file with the following command: `RunTests_$(BuildConfiguration).bat`  
+![VSTS - Bat](http://danielpalme.github.io/ReportGenerator/resources/VSTS/01_Bat.png)  
+    - Added a **Publish Test Results** step after **Publish symbols path**. This uploads the xUnit results to VSTS  
+![VSTS - Test results](http://danielpalme.github.io/ReportGenerator/resources/VSTS/02_Test_Results.png)  
+    - Added a **Publish Code Coverage Results** step after **Publish Test Results** using the following configuration:  
+![VSTS - Publish code coverage](http://danielpalme.github.io/ReportGenerator/resources/VSTS/03_Publish_Code_Coverage.png)
+    - Overall build order:  
+![VSTS - Build order](http://danielpalme.github.io/ReportGenerator/resources/VSTS/Build_Order.png)
+4. Execute build and see results  
+![VSTS - Build result](http://danielpalme.github.io/ReportGenerator/resources/VSTS/04_Build_Result.png)
+
 # TeamCity
 Navigate  to *General Settings* of your *Build Configuration Settings* and add the following artifact path:
 
