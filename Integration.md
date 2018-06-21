@@ -22,6 +22,8 @@ It contains a .NET class library and a test project based on xUnit. It also cont
 4. Execute build and see results  
 ![VSTS - Build result](http://danielpalme.github.io/ReportGenerator/resources/VSTS/04_Build_Result.png)
 
+See also this [article](https://medium.com/bluekiri/code-coverage-in-vsts-with-xunit-coverlet-and-reportgenerator-be2a64cd9c2f) by [@dotnetfer](https://twitter.com/dotnetfer).
+
 # TeamCity
 Navigate  to *General Settings* of your *Build Configuration Settings* and add the following artifact path:
 
