@@ -44,7 +44,7 @@ By default Jenkins is very restrictive about JavaScript. If you use the default 
 If you wish to use the JavaScript based dynamic features, then you have to change the _CSP_ settings in Jenkins.  
 Navigate to the [Jenkins Script Console](https://wiki.jenkins-ci.org/display/JENKINS/Jenkins+Script+Console) and execute the following command:
 ```
-System.setProperty("hudson.model.DirectoryBrowserSupport.CSP", "sandbox allow-scripts; default-src 'self';")
+System.setProperty("hudson.model.DirectoryBrowserSupport.CSP", "sandbox allow-scripts allow-same-origin; default-src 'self';")
 ```
 
 # CruiseControl .NET 
