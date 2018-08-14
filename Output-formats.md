@@ -5,6 +5,9 @@
 * **HTMLChart**: Creates a single HTML file containing a chart with historic coverage information.
 * **MHTML**: Same as **HTML** but packaged into a single [MHTML](https://en.wikipedia.org/wiki/MHTML) file.
 
+# Cobertura
+* **Cobertura**: Creates a XML file in [Cobertura format](https://github.com/cobertura/cobertura). This format integrates with tools like [VSTS](https://docs.microsoft.com/en-us/vsts/pipelines/tasks/test/publish-code-coverage-results?view=vsts) or [Jenkins](https://plugins.jenkins.io/cobertura).
+
 # XML
 * **XML**: Creates a XML file containing a summary for all classes and detailed reports for each class.
 * **XMLSummary**: Creates a single XML file containing a summary for all classes.
@@ -16,5 +19,4 @@
 # Other
 * **TextSummary**: Creates a single TXT file containing coverage information per class.
 * **CsvSummary**: Creates a single CSV file containing coverage information per class.
-* **PngChart**: Creates a single PNG file containing a chart with historic coverage information.
 * **Badges**: Creates three SVG and two PNG files that show line and/or branch coverage information.
