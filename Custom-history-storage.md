@@ -135,4 +135,4 @@ namespace MyCompany.CustomHistoryStorage
 
 **Attention**: You have to make sure, that only a single custom _IHistoryStorage_ implementation exists in that directory. Otherwise ReportGenerator would not be able to chose the correct one.
 
-**Download**: [Sample project](http://danielpalme.github.io/ReportGenerator/resources/CustomExtensions.zip)
+**Download**: [Sample project](https://danielpalme.github.io/ReportGenerator/resources/CustomExtensions.zip)
