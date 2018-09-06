@@ -11,6 +11,7 @@ Learn more about [[Output formats]] and have a look at the [sample reports](http
 Just [ask](https://github.com/danielpalme/ReportGenerator/issues) or learn how to create [[Custom reports]].
 
 Here you find some samples:
+* https://github.com/danielpalme/ReportGenerator/issues/158
 * https://github.com/danielpalme/ReportGenerator/issues/21
 * https://reportgenerator.codeplex.com/discussions/574768
 * [https://reportgenerator.codeplex.com/discussions/549821](https://reportgenerator.codeplex.com/discussions/549821#post1260590)
