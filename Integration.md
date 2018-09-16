@@ -1,4 +1,4 @@
-# VSTS
+# Azure DevOps (VSTS)
 
 1. Setup a VSTS build agent which runs on your machine: https://YOURACCOUNT.visualstudio.com/CoverageTest/_admin/_AgentQueue
 2. Commit/Push your project to VSTS.  
