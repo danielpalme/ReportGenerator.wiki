@@ -1,0 +1,1 @@
+[Learn how to use the command line parameters](https://danielpalme.github.io/ReportGenerator/usage.html)
