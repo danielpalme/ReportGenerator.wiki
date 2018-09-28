@@ -11,7 +11,7 @@ To create a custom report format you have to create a DLL, which contains one or
 In order to let ReportGenerator know about the DLL, you have to pass the path of the DLL to ReportGenerator via the `-plugins` command line parameter.  
 ReportGenerator supports both the full _.NET Framework_ and _.NET Core_. If you implement your plugin as a _.NET Standard 2.0_ library, your plugin will work in both environments.
 
-The [IReportBuilder](https://github.com/danielpalme/ReportGenerator/blob/v4/src/ReportGenerator.Core/Reporting/IReportBuilder.cs) has the following properties and methods:
+The [IReportBuilder](https://github.com/danielpalme/ReportGenerator/blob/v4/src/ReportGenerator.Core/Reporting/IReportBuilder.cs) interface has the following properties and methods:
 * `string ReportType { get; }`  
 The name of the report format. Use this name to create a report in the corresponding format by passing -reporttypes:_MyFormat_ as a commandline argument.  
 If you use the same name as one of the [[Output formats]] that come with ReportGenerator, then your implementation replaces the default one.
