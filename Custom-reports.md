@@ -32,7 +32,7 @@ This method is called at the end and the summarized results are supplied.
 ### Example
 In this step-by-step sample the report is generated in CSV format.
 * Create a new *.NET Standard 2.0 Library* project in Visual Studio
-* Add a reference to the *[ReportGenerator.Core](https://www.nuget.org/packages/ReportGenerator.Core)* Nuget package
+* Add the *[ReportGenerator.Core](https://www.nuget.org/packages/ReportGenerator.Core)* Nuget package to your project
 * Create a new class that implements the [IReportBuilder](https://github.com/danielpalme/ReportGenerator/blob/v4/src/ReportGenerator.Core/Reporting/IReportBuilder.cs) interface.
 * Add the following implementation (or change it as you like):
 ```c#
