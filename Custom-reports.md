@@ -19,9 +19,6 @@ If you use the same name as one of the [[Output formats]] that come with ReportG
 * `IReportContext ReportContext { get; set; }`  
 Contains information about the report configuration. E.g. the directory where the report file(s) should be saved.
 
-* `bool SupportsParallelClassReportExecution { get; }`
-Indicates whether class reports can be generated in parallel.
-
 * `void CreateClassReport(Class @class, IEnumerable<FileAnalysis> fileAnalyses)`  
 This method is called for every covered class in the coverage report(s). The classes are sorted by assembly then by their name.
 
@@ -51,8 +48,6 @@ namespace MyCompany.CustomReportTypes
         public string ReportType => "CsvSummary";
 
         public IReportContext ReportContext { get; set; }
-
-        public bool SupportsParallelClassReportExecution => true;
 
         public void CreateClassReport(Class @class, IEnumerable<FileAnalysis> fileAnalyses)
         {
