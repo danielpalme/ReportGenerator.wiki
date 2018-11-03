@@ -1,7 +1,7 @@
 _ReportGenerator_ has some options which allow to control its behavior.
 These settings can be changed in `appsettings.json` or via command line parameters.
 
-# Metrics
+# Risk Hotspots
 | **Command line parameter** | **Explanation** |
 | :------------------------- | :-------------- |
 | `riskHotspotsAnalysisThresholds:metricThresholdForCyclomaticComplexity=30` | Threshold for [cyclomatic complexity](https://en.wikipedia.org/wiki/Cyclomatic_complexity) metric. |
