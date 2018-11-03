@@ -16,6 +16,9 @@ Here you find some samples:
 * https://reportgenerator.codeplex.com/discussions/574768
 * [https://reportgenerator.codeplex.com/discussions/549821](https://reportgenerator.codeplex.com/discussions/549821#post1260590)
 
+### Can I change the thresholds for the _Risk Hotspots_?
+Yes, you can change them with some [[Settings]].
+
 ### Which coverage tool supports which features in the HTML report?
 |             |**Line coverage**|**Branch coverage**|**Coverage by test method**|**# Method metrics**|
 |:------------|:---------------:|:-----------------:|:-------------------------:|-------------------:|
