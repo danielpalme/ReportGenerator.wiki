@@ -29,7 +29,7 @@ In this example the historic files are retrieved and stored in an Amazon S3 Buck
 * Create a new *.NET Standard 2.0 Library* project in Visual Studio
 * Add the *[ReportGenerator.Core](https://www.nuget.org/packages/ReportGenerator.Core)* Nuget package to your project
 * Add the *[AWSSDK.S3](https://www.nuget.org/packages/AWSSDK.S3)* Nuget package to your project
-* Create a new class that implements the [IHistoryStorage](https://github.com/danielpalme/ReportGenerator/blob/v4/src/ReportGenerator.Core/Reporting/History/IHistoryStorage.cs) interface.
+* Create a new class that implements the [IHistoryStorage](https://github.com/danielpalme/ReportGenerator/blob/master/src/ReportGenerator.Core/Reporting/History/IHistoryStorage.cs) interface.
 * Add the following implementation (or change it as you like):
 
 ```c#
