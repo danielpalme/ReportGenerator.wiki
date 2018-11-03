@@ -9,11 +9,11 @@ Depending on the version of ReportGenerator you have to follow the corresponding
 
 # Version 4.x
 ## Implementation
-To create a custom history storage you have to place a DLL, which contains **one** implementation of the [IHistoryStorage](https://github.com/danielpalme/ReportGenerator/blob/master/src/ReportGenerator.Console/Reporting/History/IHistoryStorage.cs) interface, in the installation directory of ReportGenerator.
+To create a custom history storage you have to place a DLL, which contains **one** implementation of the [IHistoryStorage](https://github.com/danielpalme/ReportGenerator/blob/master/src/ReportGenerator.Core/Reporting/History/IHistoryStorage.cs) interface, in the installation directory of ReportGenerator.
 In order to let ReportGenerator know about the DLL, you have to pass the path of the DLL to ReportGenerator via the `-plugins` command line parameter.  
 ReportGenerator supports both the full _.NET Framework_ and _.NET Core_. If you implement your plugin as a _.NET Standard 2.0_ library, your plugin will work in both environments.
 
-The [IHistoryStorage](https://github.com/danielpalme/ReportGenerator/blob/master/src/ReportGenerator.Console/Reporting/History/IHistoryStorage.cs) interface has the following methods:
+The [IHistoryStorage](https://github.com/danielpalme/ReportGenerator/blob/master/src/ReportGenerator.Core/Reporting/History/IHistoryStorage.cs) interface has the following methods:
 * `IEnumerable<string> GetHistoryFilePaths();`  
 Returns all existing history file paths. The file paths should end with the names that have been passed to the `SaveFile(Stream stream, string fileName)` in the past.
 
@@ -153,7 +153,7 @@ namespace MyCompany.CustomHistoryStorage
 
 # Version 3.x
 ## Implementation
-To create a custom history storage you have to place a DLL, which contains **one** implementation of the [IHistoryStorage](https://github.com/danielpalme/ReportGenerator/blob/master/src/ReportGenerator.Console/Reporting/History/IHistoryStorage.cs) interface, in the installation directory of ReportGenerator.
+To create a custom history storage you have to place a DLL, which contains **one** implementation of the [IHistoryStorage](https://github.com/danielpalme/ReportGenerator/blob/v3.1.2.0/src/ReportGenerator.Console/Reporting/History/IHistoryStorage.cs) interface, in the installation directory of ReportGenerator.
 
 The interface has the following methods:
 * `IEnumerable<string> GetHistoryFilePaths();`  
