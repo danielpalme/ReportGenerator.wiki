@@ -13,5 +13,8 @@
 [[Integration]]
 * Learn how to integrate the HTML report into your build server
 
+[[Settings]]
+* Learn about the the available settings which allow you to control the behavior of _ReportGenerator_
+
 [[Visual Studio Coverage Tools]]
-* Learn how to use the coverage tools that come with Visual Studio together with ReportGenerator
+* Learn how to use the coverage tools that come with Visual Studio together with _ReportGenerator_
