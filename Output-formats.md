@@ -11,6 +11,9 @@ Download [sample reports](https://danielpalme.github.io/ReportGenerator/resource
 # Cobertura
 * **Cobertura**: Creates a XML file in [Cobertura format](https://github.com/cobertura/cobertura). This format integrates with tools like [VSTS](https://docs.microsoft.com/en-us/vsts/pipelines/tasks/test/publish-code-coverage-results?view=vsts) or [Jenkins](https://plugins.jenkins.io/cobertura).
 
+# SonarQube
+* **SonarQube**: Creates a XML file in [SonarQube 'Generic Test Data' format](https://docs.sonarqube.org/latest/analysis/generic-test/).
+
 # XML
 * **XML**: Creates a XML file containing a summary for all classes and detailed reports for each class.
 * **XMLSummary**: Creates a single XML file containing a summary for all classes.
