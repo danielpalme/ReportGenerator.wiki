@@ -8,7 +8,7 @@ Use the online [configuration tool](https://danielpalme.github.io/ReportGenerato
 Learn more about [[Output formats]] and have a look at the [sample reports](https://danielpalme.github.io/ReportGenerator/resources/SampleReports.zip).
 
 ### Can you add feature XYZ to the report?
-Just [ask](https://github.com/danielpalme/ReportGenerator/issues) or learn how to create [[Custom reports]].
+Just [ask](https://github.com/danielpalme/ReportGenerator/issues/new) or learn how to create [[Custom reports]].
 
 Here you find some samples:
 * https://github.com/danielpalme/ReportGenerator/issues/158
