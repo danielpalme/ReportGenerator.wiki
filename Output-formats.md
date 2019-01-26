@@ -4,7 +4,8 @@ Download [sample reports](https://danielpalme.github.io/ReportGenerator/resource
 * **HTML**: The default output format. Creates a summary overview (index.htm) and detailed reports for each class.
 * **HTMLSummary**: Creates a single HTML file (summary.htm) without links.
 * **HTMLInline**: Same as **HTML** but CSS and JavaScript is included in every HTML page. This results in larger file sizes, but can be useful for integration into build servers like VSTS, since they may block referenced CSS and JavaScript files.
-* **HtmlInline_AzurePipelines**: Same as **HTMLInline** but with modified CSS that matches the look and feel of Azure Pipelines.
+* **HtmlInline_AzurePipelines**: Same as **HTMLInline** but with modified CSS that matches the **light** look and feel of Azure Pipelines.
+* **HtmlInline_AzurePipelines_Dark**: Same as **HTMLInline** but with modified CSS that matches the **dark** look and feel of Azure Pipelines.
 * **HTMLChart**: Creates a single HTML file containing a chart with historic coverage information.
 * **MHTML**: Same as **HTML** but packaged into a single [MHTML](https://en.wikipedia.org/wiki/MHTML) file.
 
