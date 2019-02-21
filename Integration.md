@@ -2,7 +2,7 @@
 ## Azure DevOps extension
 Add the [Azure DevOps extension](https://marketplace.visualstudio.com/items?itemName=Palmmedia.reportgenerator) from the Marketplace to your build pipeline.  
 By using the _Publish Code Coverage Results_ task you can embed the HTML report into the build results.
-To make the _Code Coverage_ tab work, you have to enable the _Boards_ service of your project. Otherwise the report won't be [displayed](https://developercommunity.visualstudio.com/content/problem/385331/code-coverage-results-not-rendered-in-build-result.html).
+Please use a build agent that supports `.NET Core` (e.g. 'Hosted VS2017').
 
 ## Manual setup
 1. Setup a VSTS build agent which runs on your machine: https://YOURACCOUNT.visualstudio.com/CoverageTest/_admin/_AgentQueue
