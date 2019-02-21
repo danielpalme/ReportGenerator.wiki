@@ -1,7 +1,7 @@
 # Azure DevOps (VSTS)
 ## Azure DevOps extension
 Add the [Azure DevOps extension](https://marketplace.visualstudio.com/items?itemName=Palmmedia.reportgenerator) from the Marketplace to your build pipeline.  
-By using the _Publish Code Coverage Results_ task you can embed the HTML report into the build results.
+By using the _Publish Code Coverage Results_ task you can embed the HTML report into the build results.  
 Please use a build agent that supports `.NET Core` (e.g. 'Hosted VS2017').
 
 ## Manual setup
