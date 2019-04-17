@@ -15,6 +15,9 @@ Download [sample reports](https://danielpalme.github.io/ReportGenerator/resource
 # SonarQube
 * **SonarQube**: Creates a XML file in [SonarQube 'Generic Test Data' format](https://docs.sonarqube.org/latest/analysis/generic-test/).
 
+# TeamCity
+* **TeamCitySummary**: Command line output interpreted by TeamCity.
+
 # XML
 * **XML**: Creates a XML file containing a summary for all classes and detailed reports for each class.
 * **XMLSummary**: Creates a single XML file containing a summary for all classes.
