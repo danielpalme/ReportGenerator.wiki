@@ -4,6 +4,13 @@ Add the [Azure DevOps extension](https://marketplace.visualstudio.com/items?item
 By using the _Publish Code Coverage Results_ task you can embed the HTML report into the build results.  
 Please use a build agent that supports `.NET Core` (e.g. 'Hosted VS2017').
 
+### Attention
+The [Publish Code Coverage Results](https://github.com/microsoft/azure-pipelines-tasks/tree/master/Tasks/PublishCodeCoverageResultsV1) task from Microsoft regenerates the report with different settings and based on the supplied _Coberatura_ file (see [announcement](https://docs.microsoft.com/en-us/azure/devops/release-notes/2019/sprint-150-update#cobertura-code-coverage-report-updates)). Moreover it does not use latest version of _ReportGenerator_.  
+To disable the regeneration of the report, you can use the following environment variable in your build:
+```yaml
+disable.coverage.autogenerate: 'true'
+```
+
 ## Manual setup
 1. Setup a VSTS build agent which runs on your machine: https://YOURACCOUNT.visualstudio.com/CoverageTest/_admin/_AgentQueue
 2. Commit/Push your project to VSTS.  
