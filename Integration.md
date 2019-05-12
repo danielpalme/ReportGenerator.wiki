@@ -4,8 +4,19 @@ Add the [Azure DevOps extension](https://marketplace.visualstudio.com/items?item
 By using the _Publish Code Coverage Results_ task you can embed the HTML report into the build results.  
 Please use a build agent that supports `.NET Core` (e.g. 'Hosted VS2017').
 
+Sample YAML code:
+```yaml
+- task: Palmmedia.reportgenerator.reportgenerator-build-release-task.reportgenerator@4
+  displayName: ReportGenerator
+  inputs:
+    reports: 'src\target\reports\coverage\coverage.opencover.xml'
+    targetdir: 'src\target\reports\coverage'
+    reporttypes: 'HtmlInline_AzurePipelines;Cobertura;Badges'
+    assemblyfilters: '-xunit*'
+```
+
 ### Attention
-The [Publish Code Coverage Results](https://github.com/microsoft/azure-pipelines-tasks/tree/master/Tasks/PublishCodeCoverageResultsV1) task from Microsoft regenerates the report with different settings and based on the supplied _Coberatura_ file (see [announcement](https://docs.microsoft.com/en-us/azure/devops/release-notes/2019/sprint-150-update#cobertura-code-coverage-report-updates)). Moreover it does not use latest version of _ReportGenerator_.  
+The [Publish Code Coverage Results](https://github.com/microsoft/azure-pipelines-tasks/tree/master/Tasks/PublishCodeCoverageResultsV1) task from Microsoft regenerates the report with different settings and based on the supplied _Coberatura_ file (see [announcement](https://docs.microsoft.com/en-us/azure/devops/release-notes/2019/sprint-150-update#cobertura-code-coverage-report-updates)). Moreover it does not necessarily use latest version of _ReportGenerator_.  
 To disable the regeneration of the report, you can use the following environment variable in your build:
 ```yaml
 disable.coverage.autogenerate: 'true'
