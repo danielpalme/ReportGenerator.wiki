@@ -4,6 +4,7 @@ These settings can be changed in `appsettings.json` or via command line paramete
 # Risk Hotspots
 | **Command line parameter** | **Explanation** |
 | :------------------------- | :-------------- |
+| `riskHotspotsAnalysisThresholds:disableRiskHotspots=false` | Indicates whether risk hotspots should be disabled or not. |
 | `riskHotspotsAnalysisThresholds:metricThresholdForCyclomaticComplexity=30` | Threshold for [cyclomatic complexity](https://en.wikipedia.org/wiki/Cyclomatic_complexity) metric. |
 | `riskHotspotsAnalysisThresholds:metricThresholdForCrapScore=15` | Threshold for [crap score](https://googletesting.blogspot.de/2011/02/this-code-is-crap.html) metric |
 | `riskHotspotsAnalysisThresholds:metricThresholdForNPathComplexity=200` | Threshold for [NPath complexity](https://modess.io/npath-complexity-cyclomatic-complexity-explained) metric |
