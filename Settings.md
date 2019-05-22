@@ -4,7 +4,6 @@ These settings can be changed in `appsettings.json` or via command line paramete
 # Risk Hotspots
 | **Command line parameter** | **Explanation** |
 | :------------------------- | :-------------- |
-| `riskHotspotsAnalysisThresholds:disableRiskHotspots=false` | Indicates whether risk hotspots should be disabled or not. |
 | `riskHotspotsAnalysisThresholds:metricThresholdForCyclomaticComplexity=30` | Threshold for [cyclomatic complexity](https://en.wikipedia.org/wiki/Cyclomatic_complexity) metric. |
 | `riskHotspotsAnalysisThresholds:metricThresholdForCrapScore=15` | Threshold for [crap score](https://googletesting.blogspot.de/2011/02/this-code-is-crap.html) metric |
 | `riskHotspotsAnalysisThresholds:metricThresholdForNPathComplexity=200` | Threshold for [NPath complexity](https://modess.io/npath-complexity-cyclomatic-complexity-explained) metric |
@@ -17,4 +16,5 @@ These settings can be changed in `appsettings.json` or via command line paramete
 | `settings:maximumNumberOfHistoricCoverageFiles=100` | Maximum number of historic coverage files that get parsed. |
 | `settings:renderPngFallBackImagesForHistoryCharts=false` | Indicates whether PNG images are rendered as a fallback for history charts. Those images get displayed if JavaScript is disabled. Rendering of the images takes quite a lot of time.<br/>You should only enable this, if you work in an environment where JavaScript is disabled (e.g. Azure DevOps, Jenkins).<br/>For report types `HTMLSummary`and `HTMLInline` the PNG images are always generated. |
 | `settings:cachingDuringOfRemoteFilesInMinutes=10080` | The caching duration of code files that are downloaded from remote servers in minutes. |
+| `settings:disableRiskHotspots=false` | Indicates whether risk hotspots should be disabled or not. |
 
