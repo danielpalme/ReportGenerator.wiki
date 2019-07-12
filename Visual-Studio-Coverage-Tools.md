@@ -43,3 +43,9 @@ To get the `*.xml` file you can use the following command:
 "C:\Program Files (x86)\Microsoft Visual Studio 11.0\Team Tools\Dynamic Code Coverage Tools\CodeCoverage.exe" collect /output:DynamicCodeCoverage.coverage "PATH_OF_YOUR_EXECUTABLE_OR_DLL"
 "C:\Program Files (x86)\Microsoft Visual Studio 11.0\Team Tools\Dynamic Code Coverage Tools\CodeCoverage.exe" analyze /output:DynamicCodeCoverage.coveragexml DynamicCodeCoverage.coverage
 ```
+
+`CodeCoverage.exe` is also part of this [Microsoft.CodeCoverage](https://www.nuget.org/packages/Microsoft.CodeCoverage/) NuGet package.
+To generate the XML file you can use the following command:
+```
+%UserProfile%\.nuget\packages\microsoft.codecoverage\XYZ\build\netstandard1.0\CodeCoverage\CodeCoverage.exe analyze /output:DynamicCodeCoverage.coveragexml DynamicCodeCoverage.coverage
+```
