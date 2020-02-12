@@ -15,7 +15,7 @@ Download [sample reports](https://danielpalme.github.io/ReportGenerator/resource
 # SonarQube
 * **SonarQube**: Creates a XML file in [SonarQube 'Generic Test Data' format](https://docs.sonarqube.org/latest/analysis/generic-test/).
 
-# locv
+# lcov
 * **lcov**: Creates a text file in [lcov format](https://github.com/linux-test-project/lcov).
 
 # TeamCity
