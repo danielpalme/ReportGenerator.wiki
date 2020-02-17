@@ -1,3 +1,6 @@
+# GitHub Actions
+Add the [GitHub Action](https://github.com/marketplace/actions/reportgenerator) from the Marketplace to your build pipeline. 
+
 # Azure DevOps (VSTS)
 ## Azure DevOps extension
 Add the [Azure DevOps extension](https://marketplace.visualstudio.com/items?itemName=Palmmedia.reportgenerator) from the Marketplace to your build pipeline.  
