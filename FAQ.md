@@ -36,7 +36,7 @@ Yes, you can change them with some [[Settings]].
 |**Visual Studio**|x|||2|
 |**NCover**|x|||0|
 |**Cobertura**|x|x||3|
-|**Clover**|x|x||0|
+|**Clover**|x|x||1|
 |**JaCoCo**|x|x||2|
 |**Mbprof**|x <sup>2)</sup>|||0|
 |**gcov**|x|x||0|
