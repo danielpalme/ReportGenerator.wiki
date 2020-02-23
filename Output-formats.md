@@ -9,6 +9,10 @@ Download [sample reports](https://danielpalme.github.io/ReportGenerator/resource
 * **HTMLChart**: Creates a single HTML file containing a chart with historic coverage information.
 * **MHTML**: Same as **HTML** but packaged into a single [MHTML](https://en.wikipedia.org/wiki/MHTML) file.
 
+# Clover
+* **Clover**: Creates a XML file in [Clover format](https://bitbucket.org/atlassian/clover). This format integrates with tools like [Atlassian Bamboo](https://www.atlassian.com/software/bamboo).  
+XSD: https://bitbucket.org/atlassian/clover/src/default/etc/schema/clover.xsd
+
 # Cobertura
 * **Cobertura**: Creates a XML file in [Cobertura format](https://github.com/cobertura/cobertura). This format integrates with tools like [VSTS](https://docs.microsoft.com/en-us/vsts/pipelines/tasks/test/publish-code-coverage-results?view=vsts) or [Jenkins](https://plugins.jenkins.io/cobertura).
 
@@ -30,6 +34,7 @@ Download [sample reports](https://danielpalme.github.io/ReportGenerator/resource
 * **LatexSummary**: Creates a single TEX file containing a summary for all classes.
 
 # Other
+* **JsonSummary**: Creates a single JSON file containing a summary for all classes.
 * **TextSummary**: Creates a single TXT file containing coverage information per class.
 * **CsvSummary**: Creates a single CSV file containing coverage information per class.
 * **PngChart**: Creates a single PNG file containing a chart with historic coverage information.
