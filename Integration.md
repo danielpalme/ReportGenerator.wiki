@@ -48,6 +48,56 @@ To disable the regeneration of the report, you can use the following environment
 disable.coverage.autogenerate: 'true'
 ```
 
+### History
+If you are using Azure DevOps and want to use history function you do not have to write a custom plugin for history storage.
+Instead you can store the history files in Azure Artifacts as Universal Packages.
+So the build pipeline is something like this:
+
+- Get the previous history from Azure Artifacts
+- Generate the report and new history
+- Put the new history to Azure Artifacts
+
+Your YAML pipeline might look like this sample:
+```yaml
+variables:
+  disable.coverage.autogenerate: 'true'
+  codecoveragehistory.directory: '$(Build.ArtifactStagingDirectory)\history'
+  codecoveragehistory.feedName: '$(Build.Repository.Name)-$(Build.SourceBranchName)'
+```
+
+```yaml
+- task: UniversalPackages@0
+  displayName: Get code coverage history from Azure Artifacts
+  continueOnError: true
+  inputs:
+    command: 'download'
+    downloadDirectory: '$(codecoveragehistory.directory)'
+    feedsToUse: 'internal'
+    vstsFeed: 'xxxxxxx'
+    vstsFeedPackage: '$(codecoveragehistory.feedName)'
+    vstsPackageVersion: '0.*'
+    
+- task: reportgenerator@4
+  displayName: 'Create Code coverage report'
+  inputs:
+    reports: '$(Build.SourcesDirectory)\**\coverage.cobertura.xml'
+    targetdir: '$(Build.SourcesDirectory)\CodeCoverage'
+    historydir: '$(codecoveragehistory.directory)'
+    title: 'Merged code coverage for $(Build.Repository.Name)-$(Build.SourceBranchName)'
+
+- task: UniversalPackages@0
+  displayName: Publish code coverage history to Azure Artifacts
+  inputs:
+    command: 'publish'
+    publishDirectory: '$(codecoveragehistory.directory)'
+    feedsToUsePublish: 'internal'
+    vstsFeedPublish: 'xxxxxx'
+    vstsFeedPackagePublish: '$(codecoveragehistory.feedName)'
+    versionOption: 'patch'
+    packagePublishDescription: 'Code Coverage History for repository $(Build.Repository.Name) on branch $(Build.SourceBranchName)'
+    verbosity: 'Information'
+```
+
 ## Manual setup
 1. Setup a VSTS build agent which runs on your machine: https://YOURACCOUNT.visualstudio.com/CoverageTest/_admin/_AgentQueue
 2. Commit/Push your project to VSTS.  
