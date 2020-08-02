@@ -18,4 +18,4 @@ These settings can be changed in `appsettings.json` or via command line paramete
 | `settings:renderPngFallBackImagesForHistoryCharts=false` | Indicates whether PNG images are rendered as a fallback for history charts. Those images get displayed if JavaScript is disabled. Rendering of the images takes quite a lot of time.<br/>You should only enable this, if you work in an environment where JavaScript is disabled (e.g. Azure DevOps, Jenkins).<br/>For report types `HTMLSummary`and `HTMLInline` the PNG images are always generated. |
 | `settings:cachingDurationOfRemoteFilesInMinutes=10080` | The caching duration of code files that are downloaded from remote servers in minutes. |
 | `settings:disableRiskHotspots=false` | Indicates whether risk hotspots should be disabled or not. |
-
+| `settings:excludeTestProjects=false` | Indicates whether test projects should be included or not (only for Clover files). |
