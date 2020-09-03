@@ -19,3 +19,4 @@ These settings can be changed in `appsettings.json` or via command line paramete
 | `settings:cachingDurationOfRemoteFilesInMinutes=10080` | The caching duration of code files that are downloaded from remote servers in minutes. |
 | `settings:disableRiskHotspots=false` | Indicates whether risk hotspots should be disabled or not. |
 | `settings:excludeTestProjects=false` | Indicates whether test projects should be included or not (only for Clover files). |
+| `settings:createSubdirectoryForAllReportTypes=false` | Indicates whether a subdirectory should be created in the target directory for each report type. |
