@@ -1,6 +1,9 @@
 [[FAQ]]
 * Frequently asked questions
 
+[[Calculation details]]
+* Learn how ReportGenerator calculates its metrics
+
 [[Output formats]]
 * Learn which output formats are provided
 
