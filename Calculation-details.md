@@ -41,3 +41,13 @@ The detailed list will show a sum of 70 lines, since _File 1_ is counted twice
 _Covered branches_ is the number of executed branches. _Total branches_ is the total number of branches.  
 Only "real" branches (```<BranchPoint>``` in OpenCover XML)  are taken into account.  
 OpenCover counts differently here, it counts one extra branch per method.
+
+## Metrics
+The metrics section in each class report contains values available in the coverage files supplied to ReportGenerator.  
+Each coverage format contains [different metrics](https://github.com/danielpalme/ReportGenerator/wiki/FAQ#which-coverage-tool-supports-which-features-in-the-html-report).
+
+![Metrics](https://danielpalme.github.io/ReportGenerator/resources/metrics.png)
+
+Metrics are always displayed as they are provided in the coverage file. ReportGenerator does not (re-)calculate those values itself.  
+This may result in inconsistent values if you merge several coverage files. In this case the minimum/maximum value is used.  
+Metrics may also be inconsistent compared to the values ReportGenerator calculated itself. For instance, the branch coverage is calculated by ReportGenerator as described above. But OpenCover reports may contain a different value, see section **Branch coverage** above.
