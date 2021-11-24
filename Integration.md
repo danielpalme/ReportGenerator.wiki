@@ -78,7 +78,7 @@ variables:
     vstsFeedPackage: '$(codecoveragehistory.feedName)'
     vstsPackageVersion: '0.*'
     
-- task: reportgenerator@4
+- task: reportgenerator@5
   displayName: 'Create Code coverage report'
   inputs:
     reports: '$(Build.SourcesDirectory)\**\coverage.cobertura.xml'
