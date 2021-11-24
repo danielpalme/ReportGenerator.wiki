@@ -33,7 +33,7 @@ Please use a build agent that supports `.NET Core` (e.g. 'Hosted VS2017').
 
 Sample YAML code:
 ```yaml
-- task: Palmmedia.reportgenerator.reportgenerator-build-release-task.reportgenerator@4
+- task: reportgenerator@5
   displayName: ReportGenerator
   inputs:
     reports: 'src\target\reports\coverage\coverage.opencover.xml'
