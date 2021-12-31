@@ -1,3 +1,7 @@
+### Does _ReportGenerator_ collect any user data?
+_ReportGenerator_ does not gather any user data.
+No statistics, telemetry or other tracking data is collected. The tool operates strictly locally.
+
 ### How do I get started with the command line parameters of _ReportGenerator_?
 Use the online [configuration tool](https://danielpalme.github.io/ReportGenerator/usage.html) to get started quickly.
 
