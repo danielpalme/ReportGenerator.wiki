@@ -93,7 +93,6 @@ namespace MyCompany.CustomReportTypes
 ## Advanced
 * The class [ReportResources](https://github.com/danielpalme/ReportGenerator/blob/master/src/ReportGenerator.Core/Properties/ReportResources.resx) already defines some resource strings. You may want to reuse them in your reports.
 * The example above is relatively simple. You may also have a look the default [IReportBuilders](https://github.com/danielpalme/ReportGenerator/tree/master/src/ReportGenerator.Core/Reporting/Builders) implementations.  
-Some of them are based on [ReportBuilderBase](https://github.com/danielpalme/ReportGenerator/blob/master/src/ReportGenerator.Core/Reporting/Builders/ReportBuilderBase.cs), which uses an [IReportRenderer](https://github.com/danielpalme/ReportGenerator/blob/master/src/ReportGenerator.Core/Reporting/Builders/Rendering/IReportRenderer.cs) implementation.
 
 **Attention**: The report builders in [IReportGenerator.Reporting](https://github.com/danielpalme/ReportGenerator/tree/master/src/ReportGenerator.Core/Reporting/Builders) may change in a future release, this may break your code (if you derive from those classes).  
 The interface [IReportBuilder](https://github.com/danielpalme/ReportGenerator/blob/master/src/ReportGenerator.Core/Reporting/IReportBuilder.cs) will (most likely) not change.
