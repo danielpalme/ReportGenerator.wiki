@@ -5,7 +5,7 @@
 * Frequently asked questions
 
 [[Calculation details]]
-* Learn how _ReportGenerator _calculates its metrics
+* Learn how _ReportGenerator_ calculates its metrics
 
 [[Output formats]]
 * Learn which output formats are available
