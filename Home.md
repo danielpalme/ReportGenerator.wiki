@@ -1,11 +1,14 @@
+[[Getting started]]
+* Learn how to setup _ReportGenerator_ for [.NET](https://github.com/danielpalme/ReportGenerator/wiki/Getting-started#net), [Java](https://github.com/danielpalme/ReportGenerator/wiki/Getting-started#java) and  [NodeJS](https://github.com/danielpalme/ReportGenerator/wiki/Getting-started#nodejs)
+
 [[FAQ]]
 * Frequently asked questions
 
 [[Calculation details]]
-* Learn how ReportGenerator calculates its metrics
+* Learn how _ReportGenerator _calculates its metrics
 
 [[Output formats]]
-* Learn which output formats are provided
+* Learn which output formats are available
 
 [[Custom reports]]
 * Learn how to create custom reports
