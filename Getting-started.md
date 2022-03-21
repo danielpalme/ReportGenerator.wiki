@@ -17,7 +17,7 @@ After adding the dependencies to your project, you can execute your tests and ge
     <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     <PrivateAssets>all</PrivateAssets>
   </PackageReference>
-  <PackageReference Include="ReportGenerator" Version="5.1.2" />
+  <PackageReference Include="ReportGenerator" Version="5.1.3" />
   <PackageReference Include="xunit" Version="2.4.1" />
   <PackageReference Include="xunit.runner.visualstudio" Version="2.4.3">
     <PrivateAssets>all</PrivateAssets>
@@ -30,7 +30,7 @@ After adding the dependencies to your project, you can execute your tests and ge
 ```powershell
 dotnet test --collect:"XPlat Code Coverage"
 
-"%UserProfile%\.nuget\packages\reportgenerator\5.1.2\tools\net6.0\ReportGenerator.exe" -reports:*\TestResults\*\coverage.cobertura.xml -reporttypes:Html;TeamCitySummary -targetdir:coveragereport
+"%UserProfile%\.nuget\packages\reportgenerator\5.1.3\tools\net6.0\ReportGenerator.exe" -reports:*\TestResults\*\coverage.cobertura.xml -reporttypes:Html;TeamCitySummary -targetdir:coveragereport
 ```
 
 ## Java
@@ -86,7 +86,7 @@ After adding JaCoCo to your project (here with Maven), you can execute your test
 ```powershell
 mvn test jacoco:report
 
-dotnet tool update dontnet-reportgenerator-globaltool --tool-path tools --version 5.1.2
+dotnet tool update dontnet-reportgenerator-globaltool --tool-path tools --version 5.1.3
 tools\reportgenerator -reports:target\site\jacoco\jacoco.xml -targetdir:coveragereport -sourcedirs:src\main\java
 ```
 
@@ -98,6 +98,6 @@ After installing Istanbul, you can execute your tests and generate the coverage 
 npm i nyc --save-dev
 nyc --reporter=coberatura mocha
 
-dotnet tool update dontnet-reportgenerator-globaltool --tool-path tools --version 5.1.2
+dotnet tool update dontnet-reportgenerator-globaltool --tool-path tools --version 5.1.3
 tools\reportgenerator -reports:coverage/cobertura-coverage.xml -targetdir:coveragereport
 ```
