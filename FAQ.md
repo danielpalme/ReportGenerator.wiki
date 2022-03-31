@@ -12,7 +12,7 @@ Use the online [configuration tool](https://danielpalme.github.io/ReportGenerato
 Learn more about [[Output formats]] and have a look at the [sample reports](https://danielpalme.github.io/ReportGenerator/resources/SampleReports.zip).
 
 ### Azure DevOps extension seems to ignore my settings
-If you use the [Azure Devops extension](https://marketplace.visualstudio.com/items?itemName=Palmmedia.reportgenerator) you may notice, that some setting are not applied in the generated report in the 'Code Coverage' tab of the build results.  
+If you use the [Azure Devops extension](https://marketplace.visualstudio.com/items?itemName=Palmmedia.reportgenerator) you may notice, that some settings are not applied in the generated report in the 'Code Coverage' tab of the build results.  
 That happens if you use the [Publish Code Coverage Results](https://github.com/microsoft/azure-pipelines-tasks/tree/master/Tasks/PublishCodeCoverageResultsV1) task from Microsoft. It regenerates the report with different settings and based on the supplied _Coberatura_ file (see [announcement](https://docs.microsoft.com/en-us/azure/devops/release-notes/2019/sprint-150-update#cobertura-code-coverage-report-updates)). Moreover it does not necessarily use the latest version of _ReportGenerator_.  
 To disable the regeneration of the report, you can use the following environment variable in your build:
 ```yaml
