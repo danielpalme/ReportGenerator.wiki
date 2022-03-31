@@ -25,8 +25,6 @@ Just [ask](https://github.com/danielpalme/ReportGenerator/issues/new) or learn h
 Here you find some samples:
 * https://github.com/danielpalme/ReportGenerator/issues/158
 * https://github.com/danielpalme/ReportGenerator/issues/21
-* https://reportgenerator.codeplex.com/discussions/574768
-* [https://reportgenerator.codeplex.com/discussions/549821](https://reportgenerator.codeplex.com/discussions/549821#post1260590)
 
 ### Can I change the thresholds for the _Risk Hotspots_?
 Yes, you can change them with some [[Settings]].
