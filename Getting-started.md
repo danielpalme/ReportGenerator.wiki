@@ -30,7 +30,7 @@ After adding the dependencies to your project, you can execute your tests and ge
 ```powershell
 dotnet test --collect:"XPlat Code Coverage"
 
-"%UserProfile%\.nuget\packages\reportgenerator\5.1.4\tools\net6.0\ReportGenerator.exe" -reports:*\TestResults\*\coverage.cobertura.xml -reporttypes:Html;TeamCitySummary -targetdir:coveragereport
+"%UserProfile%\.nuget\packages\reportgenerator\5.1.4\tools\net6.0\ReportGenerator.exe" -reports:*\TestResults\*\coverage.cobertura.xml -targetdir:coveragereport
 ```
 
 ## Java
