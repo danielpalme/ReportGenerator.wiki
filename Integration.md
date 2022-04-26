@@ -131,6 +131,45 @@ Navigate  to *General Settings* of your *Build Configuration Settings* and add t
 
 Now you can download the full report as a ZIP archive and also browse the report in TeamCity.
 
+# Gitlab
+Add this [Nuget package](https://www.nuget.org/packages/ReportGenerator) or install the [global tool](https://www.nuget.org/packages/dotnet-reportgenerator-globaltool) in your pipeline.
+
+Your `.gitlab-ci.yml` pipeline will could look like this:
+```yaml
+stages:
+  - build
+  - test
+
+build_job:
+  stage: build
+  script:
+    - 'dotnet restore --packages .nuget'
+    - 'dotnet publish -c Release .\MyProject\MyProject.csproj'
+
+test_job:
+  stage: test
+  script:
+    - 'mkdir coveragereports'
+    - 'dotnet test -c Release --collect:"XPlat Code Coverage"'
+    - '.\.nuget\reportgenerator\5.1.4\tools\net6.0\ReportGenerator.exe -reports:MyProject.Test\TestResults\*\coverage.cobertura.xml -targetdir:coveragereports "-reporttypes:Html;TeamCitySummary" -verbosity:Info -historydir:coveragehistory'
+  artifacts:
+    paths:
+      - '.\coveragereports'
+  dependencies:
+    - build_job
+```
+
+With this setup the coverage report is available as a build artifact.
+
+The `reporttype` "TeamCitySummary" will make your coverage ratio available to Gitlab.  
+To evaluate it, navigate to "Settings" -> "CI/CD" -> "General pipelines" of your project.  
+Then enter the following pattern to the setting "Test coverage parsing":
+```
+`##teamcity\[buildStatisticValue key=\'CodeCoverageS\' value='(\d+\.?\d*)'\]`
+```
+
+Now you can use "Coverage report" badge.
+
 # Jenkins
 Navigate  to the *Configure* page of your project and add the following artifact path:
 
