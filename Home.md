@@ -17,7 +17,13 @@
 * Learn how to store historic files with a custom storage
 
 [[Integration]]
-* Learn how to integrate the HTML report into your build server
+* Learn how to integrate the HTML report into your build server:
+  * [GitHub Actions](https://github.com/danielpalme/ReportGenerator/wiki/Integration#github-actions)
+  * [Azure DevOps](https://github.com/danielpalme/ReportGenerator/wiki/Integration#azure-devops-vsts)
+  * [TeamCity](https://github.com/danielpalme/ReportGenerator/wiki/Integration#teamcity)
+  * [Gitlab](https://github.com/danielpalme/ReportGenerator/wiki/Integration#gitlab)
+  * [Jenkins](https://github.com/danielpalme/ReportGenerator/wiki/Integration#jenkins)
+  * [CruiseControl .NET](https://github.com/danielpalme/ReportGenerator/wiki/Integration#cruisecontrol-net)
 
 [[Settings]]
 * Learn about the the available settings which allow you to control the behavior of _ReportGenerator_
