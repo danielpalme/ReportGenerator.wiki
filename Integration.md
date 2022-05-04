@@ -152,6 +152,7 @@ test_job:
     - 'mkdir coveragereports'
     - 'dotnet test -c Release --collect:"XPlat Code Coverage"'
     - '.\.nuget\reportgenerator\5.1.5\tools\net6.0\ReportGenerator.exe -reports:MyProject.Test\TestResults\*\coverage.cobertura.xml -targetdir:coveragereports "-reporttypes:Html;TeamCitySummary" -verbosity:Info -historydir:coveragehistory'
+  coverage: '/##teamcity\[buildStatisticValue key=\'CodeCoverageS\' value='(\d+\.?\d*)'\]/'
   artifacts:
     paths:
       - '.\coveragereports'
