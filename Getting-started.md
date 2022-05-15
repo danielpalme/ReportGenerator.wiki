@@ -3,7 +3,7 @@ In general you need a tool that instruments your test code and collects coverage
 This information is typically stored in a XML file (e.g. in Cobertura format).  
 *ReportGenerator* uses this file and generates a report in HTML format (other formats are available).
 
-Use the online [configuration tool](https://danielpalme.github.io/ReportGenerator/usage) to get started quickly.
+Use the online [configuration tool](https://reportgenerator.io/usage) to get started quickly.
 
 ## .NET
 For .NET you can use [coverlet](https://github.com/coverlet-coverage/coverlet) or [altcover](https://github.com/SteveGilham/altcover) for instrumenting your test code.
