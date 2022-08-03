@@ -24,6 +24,7 @@
   * [Gitlab](https://github.com/danielpalme/ReportGenerator/wiki/Integration#gitlab)
   * [Jenkins](https://github.com/danielpalme/ReportGenerator/wiki/Integration#jenkins)
   * [CruiseControl .NET](https://github.com/danielpalme/ReportGenerator/wiki/Integration#cruisecontrol-net)
+  * [Bitbucket](https://github.com/danielpalme/ReportGenerator/wiki/Integration#bitbucket)
 
 [[Settings]]
 * Learn about the the available settings which allow you to control the behavior of _ReportGenerator_
