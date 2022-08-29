@@ -36,10 +36,16 @@ XSD: https://bitbucket.org/atlassian/clover/src/default/etc/schema/clover.xsd
 * **Latex**: Creates a single TEX file containing a summary for all classes and detailed reports for each class.
 * **LatexSummary**: Creates a single TEX file containing a summary for all classes.
 
+# Markdown
+* **MarkdownSummary**: Creates a single Markdown file containing coverage information per class.
+* **MarkdownSummary**: Creates a single Markdown file file containing delta coverage information.
+
+# Text
+* **TextSummary**: Creates a single TXT file containing coverage information per class.
+* **TextDeltaSummary**: Creates a single TXT file containing delta coverage information.
+
 # Other
 * **JsonSummary**: Creates a single JSON file containing a summary for all classes.
-* **TextSummary**: Creates a single TXT file containing coverage information per class.
 * **CsvSummary**: Creates a single CSV file containing coverage information per class.
-* **MarkdownSummary**: Creates a single Markdown file containing coverage information per class.
 * **PngChart**: Creates a single PNG file containing a chart with historic coverage information.
 * **Badges**: Creates SVGs and PNGs files that show line and/or branch coverage information.
