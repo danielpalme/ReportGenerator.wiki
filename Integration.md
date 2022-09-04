@@ -6,10 +6,10 @@ Sample YAML code:
 - name: Setup .NET Core # Required to execute ReportGenerator
   uses: actions/setup-dotnet@v1
   with:
-    dotnet-version: 6.0.300
+    dotnet-version: 6.0.400
 
 - name: ReportGenerator
-  uses: danielpalme/ReportGenerator-GitHub-Action@5.1.9
+  uses: danielpalme/ReportGenerator-GitHub-Action@5.1.10
   with:
     reports: 'coverage.xml' # REQUIRED # The coverage reports that should be parsed (separated by semicolon). Globbing is supported.
     targetdir: 'coveragereport' # REQUIRED # The directory where the generated report should be saved.
@@ -154,7 +154,7 @@ test_job:
   script:
     - 'mkdir coveragereports'
     - 'dotnet test -c Release --collect:"XPlat Code Coverage"'
-    - '.\.nuget\reportgenerator\5.1.9\tools\net6.0\ReportGenerator.exe -reports:MyProject.Test\TestResults\*\coverage.cobertura.xml -targetdir:coveragereports "-reporttypes:Html;TeamCitySummary" -verbosity:Info -historydir:coveragehistory'
+    - '.\.nuget\reportgenerator\5.1.10\tools\net6.0\ReportGenerator.exe -reports:MyProject.Test\TestResults\*\coverage.cobertura.xml -targetdir:coveragereports "-reporttypes:Html;TeamCitySummary" -verbosity:Info -historydir:coveragehistory'
   coverage: '/##teamcity\[buildStatisticValue key=''CodeCoverageS'' value=''(\d+\.?\d*)''\]/'
   artifacts:
     paths:
