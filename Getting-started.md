@@ -86,7 +86,7 @@ After adding JaCoCo to your project (here with Maven), you can execute your test
 ```powershell
 mvn test jacoco:report
 
-dotnet tool update dontnet-reportgenerator-globaltool --tool-path tools --version 5.1.10
+dotnet tool update dotnet-reportgenerator-globaltool --tool-path tools --version 5.1.10
 tools\reportgenerator -reports:target\site\jacoco\jacoco.xml -targetdir:coveragereport -sourcedirs:src\main\java
 ```
 
@@ -98,6 +98,6 @@ After installing Istanbul, you can execute your tests and generate the coverage 
 npm i nyc --save-dev
 nyc --reporter=coberatura mocha
 
-dotnet tool update dontnet-reportgenerator-globaltool --tool-path tools --version 5.1.10
+dotnet tool update dotnet-reportgenerator-globaltool --tool-path tools --version 5.1.10
 tools\reportgenerator -reports:coverage/cobertura-coverage.xml -targetdir:coveragereport
 ```
