@@ -4,12 +4,13 @@ Add the [GitHub Action](https://github.com/marketplace/actions/reportgenerator) 
 Sample YAML code:
 ```yaml
 - name: Setup .NET Core # Required to execute ReportGenerator
-  uses: actions/setup-dotnet@v1
+  uses: actions/setup-dotnet@v3
   with:
-    dotnet-version: 6.0.400
+    dotnet-version: 6.x
+    dotnet-quality: 'ga'
 
 - name: ReportGenerator
-  uses: danielpalme/ReportGenerator-GitHub-Action@5.1.10
+  uses: danielpalme/ReportGenerator-GitHub-Action@5.1.13
   with:
     reports: 'coverage.xml' # REQUIRED # The coverage reports that should be parsed (separated by semicolon). Globbing is supported.
     targetdir: 'coveragereport' # REQUIRED # The directory where the generated report should be saved.
@@ -154,7 +155,7 @@ test_job:
   script:
     - 'mkdir coveragereports'
     - 'dotnet test -c Release --collect:"XPlat Code Coverage"'
-    - '.\.nuget\reportgenerator\5.1.10\tools\net6.0\ReportGenerator.exe -reports:MyProject.Test\TestResults\*\coverage.cobertura.xml -targetdir:coveragereports "-reporttypes:Html;TeamCitySummary" -verbosity:Info -historydir:coveragehistory'
+    - '.\.nuget\reportgenerator\5.1.13\tools\net6.0\ReportGenerator.exe -reports:MyProject.Test\TestResults\*\coverage.cobertura.xml -targetdir:coveragereports "-reporttypes:Html;TeamCitySummary" -verbosity:Info -historydir:coveragehistory'
   coverage: '/##teamcity\[buildStatisticValue key=''CodeCoverageS'' value=''(\d+\.?\d*)''\]/'
   artifacts:
     paths:
