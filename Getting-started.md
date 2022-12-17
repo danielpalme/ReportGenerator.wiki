@@ -13,7 +13,7 @@ After adding the dependencies to your project, you can execute your tests and ge
 **Add dependencies to your `*.csproj` file:**
 ```xml
 <ItemGroup>
-  <PackageReference Include="coverlet.collector" Version="3.1.2">
+  <PackageReference Include="coverlet.collector" Version="3.2.0">
     <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     <PrivateAssets>all</PrivateAssets>
   </PackageReference>
