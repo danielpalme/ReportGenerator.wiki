@@ -41,7 +41,7 @@ Sample YAML code:
   displayName: ReportGenerator
   inputs:
     reports: 'src\target\reports\coverage\coverage.opencover.xml'
-    targetdir: 'src\target\reports\coverage'
+    targetdir: '$(Build.SourcesDirectory)/coveragereport'
     reporttypes: 'HtmlInline_AzurePipelines;Cobertura;Badges'
     assemblyfilters: '-xunit*'
 ```
@@ -51,6 +51,13 @@ The [Publish Code Coverage Results](https://github.com/microsoft/azure-pipelines
 To disable the regeneration of the report, you can use the following environment variable in your build:
 ```yaml
 disable.coverage.autogenerate: 'true'
+
+- task: PublishCodeCoverageResults@1
+  displayName: 'Publish code coverage results'
+  inputs:
+    codeCoverageTool: Cobertura
+    summaryFileLocation: '$(Build.SourcesDirectory)/coveragereport/Cobertura.xml'
+    reportDirectory: '$(Build.SourcesDirectory)/coveragereport'
 ```
 
 ### History
