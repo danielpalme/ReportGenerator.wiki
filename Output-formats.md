@@ -1,4 +1,4 @@
-Download [sample reports](https://danielpalme.github.io/ReportGenerator/resources/SampleReports.zip) in all available formats
+Download [sample reports](https://danielpalme.github.io/ReportGenerator/resources/SampleReports.zip) in all available formats or [browse sample reports](https://reportgenerator.io/resources/reports/index.html).
 
 # HTML
 * **HTML**: The default output format. Creates a summary overview (index.html) and detailed reports for each class.
