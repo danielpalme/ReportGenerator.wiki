@@ -12,6 +12,9 @@ Download [sample reports](https://danielpalme.github.io/ReportGenerator/resource
 * **HTMLChart**: Creates a single HTML file containing a chart with historic coverage information.
 * **MHTML**: Same as **HTML** but packaged into a single [MHTML](https://en.wikipedia.org/wiki/MHTML) file.
 
+When publishing the reports to Azure DevOps some features are not supported (light/dark theme, dynamic filtering).
+The reason is, that strict CSP rules are applied and JavaScript and some CSS rules are blocked.
+
 # Clover
 * **Clover**: Creates a XML file in [Clover format](https://bitbucket.org/atlassian/clover). This format integrates with tools like [Atlassian Bamboo](https://www.atlassian.com/software/bamboo).  
 XSD: https://bitbucket.org/atlassian/clover/src/default/etc/schema/clover.xsd
