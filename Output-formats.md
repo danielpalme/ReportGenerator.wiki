@@ -23,6 +23,9 @@ XSD: https://bitbucket.org/atlassian/clover/src/default/etc/schema/clover.xsd
 # Cobertura
 * **Cobertura**: Creates a XML file in [Cobertura format](https://github.com/cobertura/cobertura). This format integrates with tools like [Azure DevOps](https://docs.microsoft.com/en-us/azure/devops/pipelines/tasks/test/publish-code-coverage-results?view=azure-devops) or [Jenkins](https://plugins.jenkins.io/cobertura).
 
+# OpenCover
+* **OpenCover**: Creates a XML file in [OpenCover](https://github.com/OpenCover/opencover).
+
 # SonarQube
 * **SonarQube**: Creates a XML file in [SonarQube 'Generic Test Data' format](https://docs.sonarqube.org/latest/analysis/generic-test/).
 
