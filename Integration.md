@@ -10,7 +10,7 @@ Sample YAML code:
     dotnet-quality: 'ga'
 
 - name: ReportGenerator
-  uses: danielpalme/ReportGenerator-GitHub-Action@5.1.15
+  uses: danielpalme/ReportGenerator-GitHub-Action@5.1.20
   with:
     reports: 'coverage.xml' # REQUIRED # The coverage reports that should be parsed (separated by semicolon). Globbing is supported.
     targetdir: 'coveragereport' # REQUIRED # The directory where the generated report should be saved.
