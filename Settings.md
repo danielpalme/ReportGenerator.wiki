@@ -15,6 +15,14 @@ section:key=value
 | `riskHotspotsAnalysisThresholds:metricThresholdForCrapScore=15` | Threshold for [crap score](https://googletesting.blogspot.de/2011/02/this-code-is-crap.html) metric |
 | `riskHotspotsAnalysisThresholds:metricThresholdForNPathComplexity=200` | Threshold for [NPath complexity](https://modess.io/npath-complexity-cyclomatic-complexity-explained) metric |
 
+
+# Minimum coverage thresholds
+| **Command line parameter** | **Explanation** |
+| :------------------------- | :-------------- |
+| `minimumCoverageThresholds:lineCoverage=null` | Threshold for minimum line coverage. If line coverage falls below this threshold, _ReportGenerator_ will exit unsuccessfully. Value has to be a number (percentage) between 1 and 100. |
+| `minimumCoverageThresholds:branchCoverage=null` | Threshold for minimum branch coverage. If branch coverage falls below this threshold, _ReportGenerator_ will exit unsuccessfully. Value has to be a number (percentage) between 1 and 100.  |
+| `minimumCoverageThresholds:methodCoverage=null` | Threshold for minimum method coverage. If method coverage falls below this threshold, _ReportGenerator_ will exit unsuccessfully. Value has to be a number (percentage) between 1 and 100.  |
+
 # Other settings
 
 | **Command line parameter** | **Explanation** |
