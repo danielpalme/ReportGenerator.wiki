@@ -37,4 +37,5 @@ section:key=value
 | `settings:createSubdirectoryForAllReportTypes=false` | Indicates whether a subdirectory should be created in the target directory for each report type. |
 | `settings:customHeadersForRemoteFiles=null` | Custom headers (e.g. authentication headers) for remote requests<br/>Format: `key1=value1;key2=value2`<br/>Example: `"settings:customHeadersForRemoteFiles=Authorization=Bearer <JWT>"` |
 | `settings:defaultAssemblyName=Default` | The default assembly name for gcov and lcov. |
+| `settings:maximumDecimalPlacesForCoverageQuotas=1` | The maximum number of decimal places for coverage quotas / percentages. |
 
