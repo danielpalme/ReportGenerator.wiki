@@ -6,6 +6,7 @@ Download [sample reports](https://danielpalme.github.io/ReportGenerator/resource
 * **Html_Dark**: Same as Html but with a **dark** theme.
 * **Html_BlueRed**: Same as Html but with the colors blue/red instead of green/red.
 * **HTMLSummary**: Creates a single HTML file (summary.htm) without links.
+* **Html_BlueRed_Summary**: Same as HtmlSummary but with the colors blue/red instead of green/red.
 * **HTMLInline**: Same as **HTML** but CSS and JavaScript is included in every HTML page. This results in larger file sizes, but can be useful for integration into build servers like VSTS, since they may block referenced CSS and JavaScript files.
 * **HtmlInline_AzurePipelines**: Same as HtmlInline but with an adaptive **light/dark** theme matching the look and feel of Azure Pipelines.
 * **HtmlInline_AzurePipelines_Light**: Same as **HTMLInline** but with modified CSS that matches the **light** look and feel of Azure Pipelines.
