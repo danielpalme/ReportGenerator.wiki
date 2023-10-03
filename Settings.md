@@ -30,7 +30,6 @@ section:key=value
 | `settings:numberOfReportsParsedInParallel=1` | The number of XML reports / coverage files that are processed in parallel.<br/>Higher values will result in faster execution times but memory usage will grow too. |
 | `settings:numberOfReportsMergedInParallel=1` | The number of XML reports / coverage files that are merged in parallel after parsing them.<br/>Higher values will result in faster execution times but memory usage will grow too. |
 | `settings:maximumNumberOfHistoricCoverageFiles=100` | Maximum number of historic coverage files that get parsed. |
-| `settings:renderPngFallBackImagesForHistoryCharts=false` | Indicates whether PNG images are rendered as a fallback for history charts. Those images get displayed if JavaScript is disabled. Rendering of the images takes quite a lot of time.<br/>You should only enable this, if you work in an environment where JavaScript is disabled (e.g. Azure DevOps, Jenkins).<br/>For report types `HTMLSummary`and `HTMLInline` the PNG images are always generated. |
 | `settings:cachingDurationOfRemoteFilesInMinutes=10080` | The caching duration of code files that are downloaded from remote servers in minutes. |
 | `settings:disableRiskHotspots=false` | Indicates whether risk hotspots should be disabled or not. |
 | `settings:excludeTestProjects=false` | Indicates whether test projects should be included or not (only for Clover files). |
