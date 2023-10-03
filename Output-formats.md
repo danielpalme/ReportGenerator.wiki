@@ -56,5 +56,5 @@ XSD: https://bitbucket.org/atlassian/clover/src/default/etc/schema/clover.xsd
 # Other
 * **JsonSummary**: Creates a single JSON file containing a summary for all classes.
 * **CsvSummary**: Creates a single CSV file containing coverage information per class.
-* **PngChart**: Creates a single PNG file containing a chart with historic coverage information.
-* **Badges**: Creates SVGs and PNGs files that show line and/or branch coverage information.
+* **SvgChart**: Creates a single SVG file containing a chart with historic coverage information.
+* **Badges**: Creates SVG files that show line and/or branch coverage information.
