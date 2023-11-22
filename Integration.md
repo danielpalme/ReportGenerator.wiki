@@ -28,6 +28,44 @@ Sample YAML code:
     customSettings: '' # Optional custom settings (separated by semicolon). See: https://github.com/danielpalme/ReportGenerator/wiki/Settings.
     toolpath: 'reportgeneratortool' # Default directory for installing the dotnet tool.
 ```
+### History
+If you are using GitHub Actions and want to use history function you do not have to write a custom plugin for history storage.
+Instead you can store the history files as artifacts.
+So the build pipeline is something like this:
+
+- Download the previous history from artifacts (if available)
+- Generate the report and new history
+- Upload the new history to artifacts
+
+Your YAML pipeline might look like this sample:
+```yaml
+- name: Restore coverage history
+  uses: dawidd6/action-download-artifact@v2
+  with:
+	name: CoverageHistory
+	path: CoverageHistory
+  continue-on-error: true
+
+- name: ReportGenerator
+  uses: danielpalme/ReportGenerator-GitHub-Action@5
+  with:
+	reports: '*Test*/TestResults/*/coverage.cobertura.xml'
+	targetdir: 'CoverageReports'
+	historydir: 'CoverageHistory'
+	reporttypes: 'HtmlInline;Cobertura'
+
+- name: Upload coverage report
+  uses: actions/upload-artifact@v2
+  with:
+	name: CoverageReports
+	path: CoverageReports
+
+- name: Upload coverage history
+  uses: actions/upload-artifact@v2
+  with:
+	name: CoverageHistory
+	path: CoverageHistory
+```
 
 # Azure DevOps (VSTS)
 ## Azure DevOps extension
