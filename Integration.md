@@ -42,29 +42,29 @@ Your YAML pipeline might look like this sample:
 - name: Restore coverage history
   uses: dawidd6/action-download-artifact@v2
   with:
-	name: CoverageHistory
-	path: CoverageHistory
+    name: CoverageHistory
+    path: CoverageHistory
   continue-on-error: true
 
 - name: ReportGenerator
   uses: danielpalme/ReportGenerator-GitHub-Action@5
   with:
-	reports: '*Test*/TestResults/*/coverage.cobertura.xml'
-	targetdir: 'CoverageReports'
-	historydir: 'CoverageHistory'
-	reporttypes: 'HtmlInline;Cobertura'
+    reports: '*Test*/TestResults/*/coverage.cobertura.xml'
+    targetdir: 'CoverageReports'
+    historydir: 'CoverageHistory'
+    reporttypes: 'HtmlInline;Cobertura'
 
 - name: Upload coverage report
   uses: actions/upload-artifact@v2
   with:
-	name: CoverageReports
-	path: CoverageReports
+    name: CoverageReports
+    path: CoverageReports
 
 - name: Upload coverage history
   uses: actions/upload-artifact@v2
   with:
-	name: CoverageHistory
-	path: CoverageHistory
+    name: CoverageHistory
+    path: CoverageHistory
 ```
 
 # Azure DevOps (VSTS)
