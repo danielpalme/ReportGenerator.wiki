@@ -8,6 +8,11 @@ section:key=value
 --section:key=value
 ```
 
+If you are using the [GitHub Action](https://github.com/marketplace/actions/reportgenerator) or the [Azure DevOps extension](https://marketplace.visualstudio.com/items?itemName=Palmmedia.reportgenerator), you can apply settings via the `customSettings` parameter:
+```yml
+  customSettings: 'section:key=value'
+```
+
 # Risk Hotspots
 | **Command line parameter** | **Explanation** |
 | :------------------------- | :-------------- |
