@@ -96,7 +96,7 @@ After installing Istanbul, you can execute your tests and generate the coverage 
 
 ```powershell
 npm i nyc --save-dev
-nyc --reporter=coberatura mocha
+nyc --reporter=cobertura mocha
 
 dotnet tool update dotnet-reportgenerator-globaltool --tool-path tools --version 5.2.0
 tools\reportgenerator -reports:coverage/cobertura-coverage.xml -targetdir:coveragereport
