@@ -43,4 +43,6 @@ If you are using the [GitHub Action](https://github.com/marketplace/actions/repo
 | `settings:defaultAssemblyName=Default` | The default assembly name for gcov and lcov. |
 | `settings:maximumDecimalPlacesForCoverageQuotas=1` | The maximum number of decimal places for coverage quotas / percentages. |
 | `settings:HistoryFileNamePrefix=null` | The prefix for history files. |
+| `settings:rawMode=false` | "Raw mode" disables that coverage data of nested or compiler generated classes is included in the parent class.
+<br/>This is useful to merge several Cobertura files into a single file, since the original class structure remains untouched.<br/><br/>Limitation: Raw mode is currently only supported for Cobertura files. |
 
