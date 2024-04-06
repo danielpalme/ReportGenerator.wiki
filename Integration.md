@@ -101,7 +101,8 @@ disable.coverage.autogenerate: 'true' # Global environment variable
 ```
 
 The [PublishCodeCoverageResultsV1](https://learn.microsoft.com/de-de/azure/devops/pipelines/tasks/reference/publish-code-coverage-results-v1?view=azure-pipelines) will get [deprecated](https://devblogs.microsoft.com/devops/new-pccr-task/).  
-You should use the [PublishCodeCoverageResults@2](https://learn.microsoft.com/de-de/azure/devops/pipelines/tasks/reference/publish-code-coverage-results-v2?view=azure-pipelines) instead. The new version has several disadvantages regarding the limited report in the `Code Coverage` tab within Azure DevOps
+Microsoft recommends to use the [PublishCodeCoverageResults@2](https://learn.microsoft.com/de-de/azure/devops/pipelines/tasks/reference/publish-code-coverage-results-v2?view=azure-pipelines) instead.  
+The new version has several disadvantages regarding the report in the `Code Coverage` tab within Azure DevOps
 - No branch and method coverage
 - No details page for each class
 
