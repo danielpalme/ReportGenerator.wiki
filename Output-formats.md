@@ -46,6 +46,7 @@ XSD: https://bitbucket.org/atlassian/clover/src/default/etc/schema/clover.xsd
 
 # Markdown
 * **MarkdownSummary**: Creates a single Markdown file containing coverage information per class.
+* **MarkdownAssembliesSummary**: Creates a single Markdown file containing coverage information per assembly.
 * **MarkdownSummaryGithub** Creates a single Markdown file containing coverage information per class. The report is optimized for GitHub.
 * **MarkdownDeltaSummary**: Creates a single Markdown file file containing delta coverage information.
 
