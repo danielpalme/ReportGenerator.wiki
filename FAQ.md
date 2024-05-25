@@ -19,6 +19,8 @@ To disable the regeneration of the report, you can use the following environment
 disable.coverage.autogenerate: 'true'
 ```
 
+More details can be found [here](https://github.com/danielpalme/ReportGenerator/wiki/Integration#attention).
+
 ### Can you add feature XYZ to the report?
 Just [ask](https://github.com/danielpalme/ReportGenerator/issues/new) or learn how to create [[Custom reports]].
 
