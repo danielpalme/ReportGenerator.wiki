@@ -4,7 +4,7 @@ Add the [GitHub Action](https://github.com/marketplace/actions/reportgenerator) 
 Sample YAML code:
 ```yaml
 - name: Setup .NET Core # Required to execute ReportGenerator
-  uses: actions/setup-dotnet@v3
+  uses: actions/setup-dotnet@v4
   with:
     dotnet-version: 8.x
     dotnet-quality: 'ga'
@@ -40,7 +40,7 @@ So the build pipeline is something like this:
 Your YAML pipeline might look like this sample:
 ```yaml
 - name: Restore coverage history
-  uses: dawidd6/action-download-artifact@v2
+  uses: dawidd6/action-download-artifact@v3
   with:
     name: CoverageHistory
     path: CoverageHistory
@@ -55,13 +55,13 @@ Your YAML pipeline might look like this sample:
     reporttypes: 'HtmlInline;Cobertura'
 
 - name: Upload coverage report
-  uses: actions/upload-artifact@v2
+  uses: actions/upload-artifact@v4
   with:
     name: CoverageReports
     path: CoverageReports
 
 - name: Upload coverage history
-  uses: actions/upload-artifact@v2
+  uses: actions/upload-artifact@v4
   with:
     name: CoverageHistory
     path: CoverageHistory
