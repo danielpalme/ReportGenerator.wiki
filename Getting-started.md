@@ -6,20 +6,20 @@ This information is typically stored in a XML file (e.g. in Cobertura format).
 Use the online [configuration tool](https://reportgenerator.io/usage) to get started quickly.
 
 ## .NET
-For .NET you can use [coverlet](https://github.com/coverlet-coverage/coverlet) or [altcover](https://github.com/SteveGilham/altcover) for instrumenting your test code.
+For .NET you can use [Microsoft CodeCoverage](https://github.com/microsoft/codecoverage), [coverlet](https://github.com/coverlet-coverage/coverlet) or [altcover](https://github.com/SteveGilham/altcover) for instrumenting your test code.
 
 After adding the dependencies to your project, you can execute your tests and generate the coverage report.
 
 **Add dependencies to your `*.csproj` file:**
 ```xml
 <ItemGroup>
-  <PackageReference Include="coverlet.collector" Version="6.0.0">
+  <PackageReference Include="coverlet.collector" Version="6.0.2">
     <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     <PrivateAssets>all</PrivateAssets>
   </PackageReference>
-  <PackageReference Include="ReportGenerator" Version="5.2.0" />
-  <PackageReference Include="xunit" Version="2.5.3" />
-  <PackageReference Include="xunit.runner.visualstudio" Version="2.5.3">
+  <PackageReference Include="ReportGenerator" Version="5.3.5" />
+  <PackageReference Include="xunit" Version="2.8.1" />
+  <PackageReference Include="xunit.runner.visualstudio" Version="2.8.1">
     <PrivateAssets>all</PrivateAssets>
     <IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
   </PackageReference>
@@ -30,7 +30,7 @@ After adding the dependencies to your project, you can execute your tests and ge
 ```powershell
 dotnet test --collect:"XPlat Code Coverage"
 
-"%UserProfile%\.nuget\packages\reportgenerator\5.2.0\tools\net6.0\ReportGenerator.exe" -reports:*\TestResults\*\coverage.cobertura.xml -targetdir:coveragereport
+"%UserProfile%\.nuget\packages\reportgenerator\5.3.5\tools\net8.0\ReportGenerator.exe" -reports:*\TestResults\*\coverage.cobertura.xml -targetdir:coveragereport
 ```
 
 ## Java
@@ -86,7 +86,7 @@ After adding JaCoCo to your project (here with Maven), you can execute your test
 ```powershell
 mvn test jacoco:report
 
-dotnet tool update dotnet-reportgenerator-globaltool --tool-path tools --version 5.2.0
+dotnet tool update dotnet-reportgenerator-globaltool --tool-path tools --version 5.3.5
 tools\reportgenerator -reports:target\site\jacoco\jacoco.xml -targetdir:coveragereport -sourcedirs:src\main\java
 ```
 
@@ -98,6 +98,6 @@ After installing Istanbul, you can execute your tests and generate the coverage 
 npm i nyc --save-dev
 nyc --reporter=cobertura mocha
 
-dotnet tool update dotnet-reportgenerator-globaltool --tool-path tools --version 5.2.0
+dotnet tool update dotnet-reportgenerator-globaltool --tool-path tools --version 5.3.5
 tools\reportgenerator -reports:coverage/cobertura-coverage.xml -targetdir:coveragereport
 ```
