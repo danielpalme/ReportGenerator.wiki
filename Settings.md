@@ -16,8 +16,8 @@ If you are using the [GitHub Action](https://github.com/marketplace/actions/repo
 # Risk Hotspots
 | **Command line parameter** | **Explanation** |
 | :------------------------- | :-------------- |
-| `riskHotspotsAnalysisThresholds:metricThresholdForCyclomaticComplexity=30` | Threshold for [cyclomatic complexity](https://en.wikipedia.org/wiki/Cyclomatic_complexity) metric. |
-| `riskHotspotsAnalysisThresholds:metricThresholdForCrapScore=15` | Threshold for [crap score](https://googletesting.blogspot.de/2011/02/this-code-is-crap.html) metric |
+| `riskHotspotsAnalysisThresholds:metricThresholdForCyclomaticComplexity=15` | Threshold for [cyclomatic complexity](https://en.wikipedia.org/wiki/Cyclomatic_complexity) metric. |
+| `riskHotspotsAnalysisThresholds:metricThresholdForCrapScore=30` | Threshold for [crap score](https://googletesting.blogspot.de/2011/02/this-code-is-crap.html) metric |
 | `riskHotspotsAnalysisThresholds:metricThresholdForNPathComplexity=200` | Threshold for [NPath complexity](https://modess.io/npath-complexity-cyclomatic-complexity-explained) metric |
 
 
