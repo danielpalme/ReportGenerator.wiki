@@ -42,6 +42,9 @@ _Covered branches_ is the number of executed branches. _Total branches_ is the t
 Only "real" branches (```<BranchPoint>``` in OpenCover XML)  are taken into account.  
 OpenCover counts differently here, it counts one extra branch per method.
 
+**Method coverage**: _Covered methods_ devided by _Total methods_. Only available if _Total methods_ is greater than 0.  
+_Covered methods_ is the number of methods with at least one covered line. _Total methods_ is the total number of methods.  
+
 ## Metrics
 The metrics section in each class report contains values available in the coverage files supplied to ReportGenerator.  
 Each coverage format contains [different metrics](https://github.com/danielpalme/ReportGenerator/wiki/FAQ#which-coverage-tool-supports-which-features-in-the-html-report).
