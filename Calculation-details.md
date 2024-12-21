@@ -15,7 +15,7 @@ This page explains how ReportGenerator calculates its metrics.
 **Total lines**: The total number of lines. The number of lines of all files are summed up. If you have files containing several classes then the result in the summary table and the sum of all classes may differ.  
 Reason: The summary table counts every file only once, in the detailed list files are counted several times. E.g.:
 
-![Total lines](https://cloud.githubusercontent.com/assets/859606/26761496/d5659b9e-4930-11e7-9841-c9b0b7c7e178.png)
+![Total lines](https://github.com/user-attachments/assets/76cd94ec-885a-46a9-b11f-714c680bca32)
 
 Example:  
 Let's assume the code in structured in the following files:
