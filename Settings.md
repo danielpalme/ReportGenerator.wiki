@@ -27,6 +27,7 @@ If you are using the [GitHub Action](https://github.com/marketplace/actions/repo
 | `minimumCoverageThresholds:lineCoverage=null` | Threshold for minimum line coverage. If line coverage falls below this threshold, _ReportGenerator_ will exit unsuccessfully. Value has to be a number (percentage) between 1 and 100. |
 | `minimumCoverageThresholds:branchCoverage=null` | Threshold for minimum branch coverage. If branch coverage falls below this threshold, _ReportGenerator_ will exit unsuccessfully. Value has to be a number (percentage) between 1 and 100.  |
 | `minimumCoverageThresholds:methodCoverage=null` | Threshold for minimum method coverage. If method coverage falls below this threshold, _ReportGenerator_ will exit unsuccessfully. Value has to be a number (percentage) between 1 and 100.  |
+| `minimumCoverageThresholds:fullMethodCoverage=null` | Threshold for minimum full method coverage. If full method coverage falls below this threshold, _ReportGenerator_ will exit unsuccessfully. Value has to be a number (percentage) between 1 and 100.  |
 
 # Other settings
 
