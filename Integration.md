@@ -17,6 +17,7 @@ Sample YAML code:
     reporttypes: 'HtmlInline;Cobertura' # The output formats and scope (separated by semicolon) Values: Badges, Clover, Cobertura, OpenCover, CsvSummary, Html, Html_Dark, Html_Light, Html_BlueRed, HtmlChart, HtmlInline, HtmlInline_AzurePipelines, HtmlInline_AzurePipelines_Dark, HtmlInline_AzurePipelines_Light, HtmlSummary, Html_BlueRed_Summary, JsonSummary, Latex, LatexSummary, lcov, MarkdownSummary, MarkdownSummaryGithub, MarkdownDeltaSummary, MHtml, SvgChart, SonarQube, TeamCitySummary, TextSummary, TextDeltaSummary, Xml, XmlSummary
     sourcedirs: '' # Optional directories which contain the corresponding source code (separated by semicolon). The source directories are used if coverage report contains classes without path information.
     historydir: '' # Optional directory for storing persistent coverage information. Can be used in future reports to show coverage evolution.
+    workingdir: '' # Optional working directory. If available, the targetdir, sourcedirs and historydir are interpreted relative to the working directory (only if not specified as absolute paths).'
     plugins: '' # Optional plugin files for custom reports or custom history storage (separated by semicolon).
     assemblyfilters: '+*' # Optional list of assemblies that should be included or excluded in the report. Exclusion filters take precedence over inclusion filters. Wildcards are allowed.
     classfilters: '+*' # Optional list of classes that should be included or excluded in the report. Exclusion filters take precedence over inclusion filters. Wildcards are allowed.
@@ -71,7 +72,7 @@ Your YAML pipeline might look like this sample:
 ## Azure DevOps extension
 Add the [Azure DevOps extension](https://marketplace.visualstudio.com/items?itemName=Palmmedia.reportgenerator) from the Marketplace to your build pipeline.  
 By using the _Publish Code Coverage Results_ task you can embed the HTML report into the build results.  
-Please use a build agent that supports `.NET Core` (e.g. 'Hosted VS2017').
+Please use a build agent that supports `.NET Core` (e.g. 'ubuntu-latest').
 
 Sample YAML code:
 ```yaml
@@ -100,11 +101,11 @@ disable.coverage.autogenerate: 'true' # Global environment variable
     DISABLE_COVERAGE_AUTOGENERATE: 'true' # Local environment variable
 ```
 
-The [PublishCodeCoverageResults@1](https://learn.microsoft.com/de-de/azure/devops/pipelines/tasks/reference/publish-code-coverage-results-v1?view=azure-pipelines) will get [deprecated](https://devblogs.microsoft.com/devops/new-pccr-task/).  
+The [PublishCodeCoverageResults@1](https://learn.microsoft.com/de-de/azure/devops/pipelines/tasks/reference/publish-code-coverage-results-v1?view=azure-pipelines) has been [deprecated](https://devblogs.microsoft.com/devops/new-pccr-task/).  
 Microsoft recommends to use the [PublishCodeCoverageResults@2](https://learn.microsoft.com/de-de/azure/devops/pipelines/tasks/reference/publish-code-coverage-results-v2?view=azure-pipelines) instead.  
-The new version has several disadvantages regarding the report in the `Code Coverage` tab within Azure DevOps
-- No branch and method coverage
-- No details page for each class
+The new version has several disadvantags
+- It uses an old version of _ReportGenerator_
+- It regenerates the report and no custom options can be applied
 
 **Recommendation**:  
 Use the setting `publishCodeCoverageResults: true` of the *ReportGenerator* task. This way you don't have to use the *PublishCodeCoverageResults@1* or *PublishCodeCoverageResults@2* task at all.  
