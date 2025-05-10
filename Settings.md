@@ -16,10 +16,12 @@ If you are using the [GitHub Action](https://github.com/marketplace/actions/repo
 # Risk Hotspots
 | **Command line parameter** | **Explanation** |
 | :------------------------- | :-------------- |
-| `riskHotspotsAnalysisThresholds:metricThresholdForCyclomaticComplexity=15` | Threshold for [cyclomatic complexity](https://en.wikipedia.org/wiki/Cyclomatic_complexity) metric. |
-| `riskHotspotsAnalysisThresholds:metricThresholdForCrapScore=30` | Threshold for [crap score](https://googletesting.blogspot.de/2011/02/this-code-is-crap.html) metric |
-| `riskHotspotsAnalysisThresholds:metricThresholdForNPathComplexity=200` | Threshold for [NPath complexity](https://modess.io/npath-complexity-cyclomatic-complexity-explained) metric |
-
+| `riskHotspotsAnalysisThresholds:metricThresholdForCyclomaticComplexity=15` | Minimum threshold for [cyclomatic complexity](https://en.wikipedia.org/wiki/Cyclomatic_complexity) metric. Only metrics greater the threshold will be considered a risk hotspot. |
+| `riskHotspotsAnalysisThresholds:metricThresholdForCrapScore=30` | Minimum threshold for [crap score](https://googletesting.blogspot.de/2011/02/this-code-is-crap.html) metric. Only metrics greater the threshold will be considered a risk hotspot. |
+| `riskHotspotsAnalysisThresholds:metricThresholdForNPathComplexity=200` | Minimum threshold for [NPath complexity](https://modess.io/npath-complexity-cyclomatic-complexity-explained) metric. Only metrics greater the threshold will be considered a risk hotspot. |
+| `riskHotspotsAnalysisThresholds:maximumThresholdForCyclomaticComplexity=null` | Maximum threshold for [cyclomatic complexity](https://en.wikipedia.org/wiki/Cyclomatic_complexity) metric. If any risk hotspot is greater than this threshold, _ReportGenerator_ will exit unsuccessfully. |
+| `riskHotspotsAnalysisThresholds:maximumThresholdForCrapScore=null` | Minimum threshold for [crap score](https://googletesting.blogspot.de/2011/02/this-code-is-crap.html) metric. If any risk hotspot is greater than this threshold, _ReportGenerator_ will exit unsuccessfully. |
+| `riskHotspotsAnalysisThresholds:maximumThresholdForNPathComplexity=null` | Minimum threshold for [NPath complexity](https://modess.io/npath-complexity-cyclomatic-complexity-explained) metric.If any risk hotspot is greater than this threshold, _ReportGenerator_ will exit unsuccessfully. |
 
 # Minimum coverage thresholds
 | **Command line parameter** | **Explanation** |
