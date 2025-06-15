@@ -45,6 +45,7 @@ If you are using the [GitHub Action](https://github.com/marketplace/actions/repo
 | `settings:customHeadersForRemoteFiles=null` | Custom headers (e.g. authentication headers) for remote requests<br/>Format: `key1=value1;key2=value2`<br/>Example: `"settings:customHeadersForRemoteFiles=Authorization=Bearer <JWT>"` |
 | `settings:defaultAssemblyName=Default` | The default assembly name for gcov and lcov. |
 | `settings:maximumDecimalPlacesForCoverageQuotas=1` | The maximum number of decimal places for coverage quotas / percentages. |
+| `settings:applyMaximumGroupingLevel=false` | Indicates whether the maximum grouping level should be applied instead of the default 'By assembly' grouping. |
 | `settings:HistoryFileNamePrefix=null` | The prefix for history files. |
 | `settings:rawMode=false` | "Raw mode" disables that coverage data of nested or compiler generated classes is included in the parent class.<br/>This is useful to merge several Cobertura files into a single file, since the original class structure remains untouched.<br/>Limitation: Raw mode is currently only supported for Cobertura and dotCover files.<br/>You need a [PRO license](https://reportgenerator.io/pro) to use this feature. |
 
