@@ -39,7 +39,7 @@ Yes, you can change them with some [[Settings]].
 |**dotCover**|x||x|0|
 |**Visual Studio**|x||x|2|
 |**NCover**|x||x|0|
-|**Cobertura**|x|x|x <sup>2)</sup>|3|
+|**Cobertura**|x|x|x <sup>2)</sup>|5 <sup>2)|
 |**JaCoCo**|x|x|x|2|
 |**Clover**|x|x|x|1|
 |**Scoverage**|x|x|x|2|
