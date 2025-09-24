@@ -2,10 +2,10 @@ ReportGenerator supports several [[Output formats]] out of the box. Starting wit
 Additional formats can be supplied as plugins.
 
 Depending on the version of ReportGenerator you have to follow the corresponding instructions:
-- [Version 4.x](#version-4x)
+- [Version 5.x](#version-5x)
 - [Version 3.x](#version-3x)
 
-# Version 4.x
+# Version 5.x
 ## Basics
 To create a custom report format you have to create a DLL, which contains one or multiple implementations of the [IReportBuilder](https://github.com/danielpalme/ReportGenerator/blob/master/src/ReportGenerator.Core/Reporting/IReportBuilder.cs) interface.  
 In order to let ReportGenerator know about the DLL, you have to pass the path of the DLL to ReportGenerator via the `-plugins` command line parameter.  
@@ -88,7 +88,7 @@ namespace MyCompany.CustomReportTypes
 * Compile
 * Pass the path of the DLL to ReportGenerator via the `-plugins` command line parameter
 
-**Download**: [Sample project (Version 4.x)](https://danielpalme.github.io/ReportGenerator/resources/CustomExtensions_v4.zip)
+**Download**: [Sample project (Version 5.x)](https://danielpalme.github.io/ReportGenerator/resources/CustomExtensions_v5.zip)
 
 ## Advanced
 * The class [ReportResources](https://github.com/danielpalme/ReportGenerator/blob/master/src/ReportGenerator.Core/Properties/ReportResources.resx) already defines some resource strings. You may want to reuse them in your reports.
