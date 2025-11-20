@@ -57,3 +57,10 @@ Each coverage format contains [different metrics](https://github.com/danielpalme
 Metrics are always displayed as they are provided in the coverage file. ReportGenerator does not (re-)calculate those values itself.  
 This may result in inconsistent values if you merge several coverage files. In this case the minimum/maximum value is used.  
 Metrics may also be inconsistent compared to the values ReportGenerator calculated itself. For instance, the branch coverage is calculated by ReportGenerator as described above. But OpenCover reports may contain a different value, see section **Branch coverage** above.
+
+## Charts
+History charts are only available if the `-historydir` command line parameter is used.  
+The charts only show events where at least one number changes. The first event is shown in the chart. Follow-up events with same numbers are omitted.  
+This behavior can be changed with the setting `settings:includeAllDatesInCharts=true`. With this setting all events will show up in the chart (see [[Settings]]).
+
+![Charts](https://danielpalme.github.io/ReportGenerator/resources/screenshot1@2x.webp)
