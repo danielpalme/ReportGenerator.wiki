@@ -49,3 +49,4 @@ If you are using the [GitHub Action](https://github.com/marketplace/actions/repo
 | `settings:HistoryFileNamePrefix=null` | The prefix for history files. |
 | `settings:rawMode=false` | "Raw mode" disables that coverage data of nested or compiler generated classes is included in the parent class.<br/>This is useful to merge several Cobertura files into a single file, since the original class structure remains untouched.<br/>Limitation: Raw mode is currently only supported for Cobertura and dotCover files.<br/>You need a [PRO license](https://reportgenerator.io/pro) to use this feature. |
 | `settings:includeAllDatesInCharts=false` | Indicates whether all dates should be included in charts.<br/>If `false` consecutive elements with the same value will result in a single value in the chart. |
+| `settings:preserveTrailingEmtpyLine=false` | Indicates whether whether empty trailing line in source files should be preserved. |
