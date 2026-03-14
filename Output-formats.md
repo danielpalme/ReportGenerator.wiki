@@ -27,6 +27,9 @@ XSD: https://bitbucket.org/atlassian/clover/src/default/etc/schema/clover.xsd
 # OpenCover
 * **OpenCover**: Creates a XML file in [OpenCover](https://github.com/OpenCover/opencover).
 
+# Azure DevOps
+* **cjson**: Creates a JSON file to enable [diff coverage](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference/publish-code-coverage-results-v2?view=azure-pipelines#remarks) in Azure DevOps.
+
 # SonarQube
 * **SonarQube**: Creates a XML file in [SonarQube 'Generic Test Data' format](https://docs.sonarqube.org/latest/analysis/generic-test/).
 
