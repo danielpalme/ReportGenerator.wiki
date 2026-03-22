@@ -46,7 +46,7 @@ After adding JaCoCo to your project (here with Maven), you can execute your test
       <plugin>
         <groupId>org.jacoco</groupId>
         <artifactId>jacoco-maven-plugin</artifactId>
-        <version>0.8.12</version>
+        <version>0.8.14</version>
         <executions>
           <execution>
             <goals>
