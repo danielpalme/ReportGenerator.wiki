@@ -12,26 +12,37 @@ After adding the dependencies to your project, you can execute your tests and ge
 
 **Add dependencies to your `*.csproj` file:**
 ```xml
+<PropertyGroup>
+  <UseMicrosoftTestingPlatformRunner>true</UseMicrosoftTestingPlatformRunner>
+</PropertyGroup>
 <ItemGroup>
-  <PackageReference Include="coverlet.collector" Version="10.0.0">
-    <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
-    <PrivateAssets>all</PrivateAssets>
-  </PackageReference>
-  <PackageReference Include="ReportGenerator" Version="5.5.7" />
-  <PackageReference Include="xunit.v3" Version="3.2.2" />
-  <PackageReference Include="xunit.runner.visualstudio" Version="3.1.5">
+  <PackageReference Include="coverlet.MTP" Version="10.0.1" />
+  <PackageReference Include="Microsoft.Testing.Platform" Version="2.4.0" />
+  <PackageReference Include="xunit.runner.visualstudio" Version="4.0.0">
     <PrivateAssets>all</PrivateAssets>
     <IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
   </PackageReference>
+  <PackageReference Include="xunit.v3" Version="4.0.0" />
 </ItemGroup>
+```
+
+**Update/add `global.json`:**
+```json
+{
+  "test": {
+    "runner": "Microsoft.Testing.Platform"
+  }
+}
 ```
 
 **Execute tests and create coverage report**
 ```powershell
-dotnet test --collect:"XPlat Code Coverage"
+dotnet test --coverlet"
 
-"%UserProfile%\.nuget\packages\reportgenerator\5.5.7\tools\net8.0\ReportGenerator.exe" -reports:*\TestResults\*\coverage.cobertura.xml -targetdir:coveragereport
+"%UserProfile%\.nuget\packages\reportgenerator\5.5.11\tools\net8.0\ReportGenerator.exe" -reports:*\TestResults\*\coverage.cobertura.*.xml -targetdir:coveragereport
 ```
+
+See also: https://github.com/coverlet-coverage/coverlet/blob/master/Documentation/Coverlet.MTP.Integration.md
 
 ## Java
 
@@ -86,7 +97,7 @@ After adding JaCoCo to your project (here with Maven), you can execute your test
 ```powershell
 mvn test jacoco:report
 
-dotnet tool update dotnet-reportgenerator-globaltool --tool-path tools --version 5.5.7
+dotnet tool update dotnet-reportgenerator-globaltool --tool-path tools --version 5.5.11
 tools\reportgenerator -reports:target\site\jacoco\jacoco.xml -targetdir:coveragereport -sourcedirs:src\main\java
 ```
 
@@ -98,6 +109,6 @@ After installing Istanbul, you can execute your tests and generate the coverage 
 npm i nyc --save-dev
 nyc --reporter=cobertura mocha
 
-dotnet tool update dotnet-reportgenerator-globaltool --tool-path tools --version 5.5.7
+dotnet tool update dotnet-reportgenerator-globaltool --tool-path tools --version 5.5.11
 tools\reportgenerator -reports:coverage/cobertura-coverage.xml -targetdir:coveragereport
 ```
