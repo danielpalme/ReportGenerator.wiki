@@ -39,7 +39,7 @@ After adding the dependencies to your project, you can execute your tests and ge
 ```powershell
 dotnet test --coverlet"
 
-"%UserProfile%\.nuget\packages\reportgenerator\5.5.11\tools\net8.0\ReportGenerator.exe" -reports:*\TestResults\*\coverage.cobertura.*.xml -targetdir:coveragereport
+"%UserProfile%\.nuget\packages\reportgenerator\5.5.11\tools\net8.0\ReportGenerator.exe" -reports:TestResults\coverage.cobertura.*.xml -targetdir:coveragereport
 ```
 
 See also: https://github.com/coverlet-coverage/coverlet/blob/master/Documentation/Coverlet.MTP.Integration.md
