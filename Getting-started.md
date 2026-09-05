@@ -37,7 +37,7 @@ After adding the dependencies to your project, you can execute your tests and ge
 
 **Execute tests and create coverage report**
 ```powershell
-dotnet test --coverlet"
+dotnet test --coverlet
 
 "%UserProfile%\.nuget\packages\reportgenerator\5.5.11\tools\net8.0\ReportGenerator.exe" -reports:TestResults\coverage.cobertura.*.xml -targetdir:coveragereport
 ```
