@@ -13,16 +13,17 @@ After adding the dependencies to your project, you can execute your tests and ge
 **Add dependencies to your `*.csproj` file:**
 ```xml
 <PropertyGroup>
+  <OutputType>Exe</OutputType>
   <UseMicrosoftTestingPlatformRunner>true</UseMicrosoftTestingPlatformRunner>
 </PropertyGroup>
 <ItemGroup>
-  <PackageReference Include="coverlet.MTP" Version="10.0.1" />
+  <PackageReference Include="coverlet.MTP" Version="10.1.0" />
   <PackageReference Include="Microsoft.Testing.Platform" Version="2.4.0" />
-  <PackageReference Include="xunit.runner.visualstudio" Version="4.0.0">
+  <PackageReference Include="xunit.v3" Version="4.0.2" />
+  <PackageReference Include="xunit.runner.visualstudio" Version="4.0.1">
     <PrivateAssets>all</PrivateAssets>
     <IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
   </PackageReference>
-  <PackageReference Include="xunit.v3" Version="4.0.0" />
 </ItemGroup>
 ```
 
