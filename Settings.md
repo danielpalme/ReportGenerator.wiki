@@ -1,7 +1,7 @@
-_ReportGenerator_ has some options which allow to control its behavior.
-These settings can be changed in `appsettings.json` or via command line parameters.
+_ReportGenerator_ has some advanced options which allow to control its behavior.  
+These settings can be changed in `appsettings.json` or in [.netconfig](https://github.com/danielpalme/ReportGenerator#netconfig-support) or via command line parameters.
 
-Allowed formats ([see documentation](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration/#command-line)):
+Allowed command line formats ([see documentation](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration/#command-line)):
 ```ps1
 section:key=value
 /section:key=value
